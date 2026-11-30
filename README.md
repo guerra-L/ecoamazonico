@@ -1,16 +1,42 @@
-# React + Vite
+# EcoAmazónico
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplicación web desarrollada con **React** y **Vite** orientada a la difusión de información relevante sobre la conservación de la Amazonía, su biodiversidad emblemática, la bioeconomía comunitaria y el ecoturismo responsable.
 
-Currently, two official plugins are available:
+## Contenido principal
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Indicadores clave del bioma amazónico:** datos sobre extensión forestal, biodiversidad y recursos hídricos.
+- **Catálogo interactivo de biodiversidad:** fichas filtrables por categoría (`Fauna`, `Flora`, `Ecosistema`) con nombre científico, estado de conservación, hábitat y rol ecológico.
+- **Pilares de acción:** ejes estratégicos de reforestación, bioeconomía, ecoturismo regenerativo y educación ambiental.
+- **Compromiso ecológico interactivo:** selector de acciones sostenibles para visualizar prácticas de conservación cotidianas.
 
-## React Compiler
+## Estructura del proyecto
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```text
+ecoamazonico/
+├── public/
+├── src/
+│   ├── components/
+│   │   ├── BiodiversitySection.jsx
+│   │   ├── Footer.jsx
+│   │   ├── Hero.jsx
+│   │   ├── Navbar.jsx
+│   │   └── PillarsSection.jsx
+│   ├── data/
+│   │   └── amazonData.js
+│   ├── App.css
+│   ├── App.jsx
+│   ├── index.css
+│   └── main.jsx
+├── index.html
+└── package.json
+```
 
-## Expanding the ESLint configuration
+## Comandos disponibles
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+npm install
+npm run dev
+npm run lint
+npm run build
+npm run preview
+```
