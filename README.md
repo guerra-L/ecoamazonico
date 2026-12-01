@@ -1,48 +1,52 @@
 # EcoAmazónico
 
-Aplicación web desarrollada con **React** y **Vite** enfocada en la **sostenibilidad y el medio ambiente amazónico**: conservación de la biodiversidad, soluciones frente a desafíos ambientales, bioeconomía comunitaria y educación ecológica digital.
+Aplicación web desarrollada con **React** y **Vite** enfocada en la **sostenibilidad y el medio ambiente amazónico**, con énfasis en la **preservación de cuencas y riberas del río Amazonas**, la prevención de la **contaminación en ríos y suelos**, la erradicación de la quema y la regulación del **CO₂**.
 
 ---
 
 ## 1. Tema
-**Sostenibilidad y Medio Ambiente Amazónico:** plataforma digital interactiva para la divulgación de la biodiversidad, el análisis de problemáticas ambientales y la promoción de prácticas sostenibles en la Amazonía (*EcoAmazónico*).
+**Sostenibilidad y Medio Ambiente Amazónico:** preservación de cuencas y riberas del río Amazonas frente a la contaminación de aguas y suelos, y regulación del CO₂ (*EcoAmazónico*).
 
 ## 2. Línea de investigación
-**Tecnologías de la Información y Comunicación (TIC) aplicadas a la sostenibilidad ambiental, conservación de ecosistemas y educación ecológica digital** (desarrollo de software web orientado al impacto ambiental y divulgación científica accesible).
+**Tecnologías de la Información y Comunicación (TIC) aplicadas a la sostenibilidad ambiental, conservación de cuencas hidrográficas, control de contaminación en ríos y suelos, y mitigación de emisiones de CO₂.**
 
 ## 3. Descripción del problema
-La Amazonía enfrenta presiones constantes como la deforestación, la fragmentación de hábitats, la contaminación de cuencas hídricas y el aprovechamiento no sostenible de recursos naturales. Sin embargo, gran parte de la información ambiental relevante suele encontrarse dispersa en informes técnicos complejos o poco accesibles para estudiantes, ciudadanos y comunidades locales, lo que limita la concientización, la comprensión del valor ecológico del bioma y la participación activa en acciones de conservación.
+Las cuencas y riberas del río Amazonas enfrentan un deterioro creciente por la contaminación de aguas y suelos: arrastre de cenizas, sedimentos y agroquímicos tras la quema de vegetación; vertimiento de residuos sólidos y aguas residuales; presencia de mercurio e hidrocarburos; y pérdida de fajas ribereñas. Además, la quema de suelos y bosques libera grandes cantidades de CO₂ a la atmósfera y debilita los sumideros naturales de carbono de la cuenca.
 
 ## 4. Justificación
-El desarrollo de **EcoAmazónico** se justifica por la necesidad de centralizar y presentar información ambiental clave en una interfaz web clara, comprensible e interactiva:
-- **Relevancia ambiental:** visibiliza especies vulnerables, ecosistemas prioritarios (como los humedales de aguajal) y alternativas sostenibles como la agroforestería, el monitoreo hídrico y la bioeconomía comunitaria.
-- **Relevancia tecnológica:** aplica una arquitectura modular con React y Vite que ofrece carga rápida, diseño responsivo, soporte claro/oscuro y facilidad de escalamiento para futuros módulos de datos o educación ambiental.
+El desarrollo de **EcoAmazónico** se justifica en la necesidad de explicar de forma clara e interactiva cómo la contaminación del suelo y de las riberas afecta directamente al río Amazonas y al balance de CO₂:
+- **Relevancia ambiental:** visibiliza los focos contaminantes en ríos y suelos y promueve soluciones viables como la restauración de fajas ribereñas, la agricultura sin fuego, el manejo limpio de residuos y la preservación de humedales captadores de carbono.
+- **Relevancia tecnológica:** aplica una arquitectura modular con React y Vite que ofrece carga rápida, diseño responsivo, soporte claro/oscuro y facilidad de escalamiento para futuros módulos educativos o de monitoreo comunitario.
 
 ## 5. Antecedentes
-- **RAISG y MapBiomas Amazonía:** iniciativas regionales de monitoreo socioambiental que demuestran la importancia del acceso abierto a datos sobre cobertura forestal y presiones territoriales.
-- **Programas de bioeconomía amazónica:** experiencias productivas basadas en castaña, cacao nativo y aguaje que prueban la viabilidad de generar ingresos manteniendo el bosque en pie.
-- **Plataformas digitales de educación ambiental:** portales web de divulgación científica que emplean indicadores visuales y catálogos filtrables para acercar el conocimiento ecológico al público general.
+- **RAISG y monitoreo de cuencas amazónicas:** iniciativas socioambientales que evidencian cómo la presión sobre riberas, bosques de galería y suelos impacta la conectividad hídrica y la calidad del agua.
+- **Programas de agricultura amazónica sin quema:** experiencias de manejo agroforestal y uso de rastrojos orgánicos que demuestran que es posible recuperar suelos sin recurrir a la roza y quema.
+- **Plataformas digitales de educación ambiental:** portales web interactivos que combinan indicadores territoriales, fichas ecológicas y compromisos ciudadanos para sensibilizar sobre contaminación hídrica y conservación.
 
 ## 6. Wireframe
 Esquema estructural de baja fidelidad que organiza la jerarquía visual de la plataforma:
 
 ```text
 +-------------------------------------------------------------------+
-| NAVBAR: [Logo EcoAmazónico]     [Inicio][Sostenibilidad][Bio...]  |
+| NAVBAR: [Logo EcoAmazónico] [Inicio][Sostenibilidad][Ríos y CO2]..|
 +-------------------------------------------------------------------+
-| HERO (2 columnas)                                                 |
-|  [Título + Resumen + CTAs]     | [Métricas del Bioma 2x2]         |
+| HERO: Cuencas, Riberas y Suelos Libres de Contaminación           |
+|  [Propuesta + Badges + CTAs]   | [Foto Río + Métricas 2x2]        |
 +-------------------------------------------------------------------+
-| SOSTENIBILIDAD Y MEDIO AMBIENTE                                   |
-|  [Tarjeta: Agroforestería] [Tarjeta: Cuencas] [Tarjeta: Energía]  |
+| BANDA INTERACTIVA: ¿Sabías que...? Suelo → Cuenca                 |
+|  [Píldoras de temas]           | [Dato destacado + Siguiente]     |
 +-------------------------------------------------------------------+
-| BIODIVERSIDAD AMAZÓNICA                                           |
-|  Filtros: [Todas] [Fauna] [Flora] [Ecosistema]                    |
-|  [Ficha 1]      [Ficha 2]      [Ficha 3]                          |
-|  [Ficha 4]      [Ficha 5]      [Ficha 6]                          |
+| CONTAMINACIÓN, QUEMA DE SUELOS Y SOLUCIONES SOSTENIBLES           |
+|  [Restauración de riberas] [Agricultura sin quema] [Gestión limpia]|
 +-------------------------------------------------------------------+
-| PILARES ESTRATÉGICOS (2x2) + COMPROMISO SOSTENIBLE INTERACTIVO    |
-|  [Barra de progreso %]         | [Checklist de acciones eco]      |
+| RÍOS, SUELO Y CO₂ EN EL AMAZONAS (Pestañas)                       |
+|  [Contaminación en Ríos] [Contaminación del Suelo] [Cuencas y CO2]|
++-------------------------------------------------------------------+
+| BIODIVERSIDAD AMAZÓNICA (Filtros + Modal de ficha ampliada)       |
+|  [Todas] [Fauna] [Flora] [Ecosistema] -> 6 fichas con imagen      |
++-------------------------------------------------------------------+
+| PILARES (Cuencas, Cero Quema, Control) + COMPROMISO INTERACTIVO   |
+|  [Nivel dinámico + barra %]    | [Checklist cero quema y riberas] |
 +-------------------------------------------------------------------+
 | DOCUMENTACIÓN DEL PROYECTO (Tabs)                                 |
 |  [Tema y Problema] [Antecedentes] [Wireframe] [Prototipo] [Prompt]|
@@ -53,25 +57,27 @@ Esquema estructural de baja fidelidad que organiza la jerarquía visual de la pl
 
 ## 7. Prototipo
 Prototipo web funcional de alta fidelidad implementado en **React 19 + Vite**, que incluye:
-- **Panel Hero e indicadores del bioma:** extensión de bosque tropical, porcentaje de biodiversidad, agua dulce fluvial y pueblos indígenas.
-- **Sección de sostenibilidad ambiental:** retos actuales de la Amazonía y sus soluciones sostenibles (agroforestería, monitoreo de cuencas y energía solar comunitaria).
-- **Catálogo filtrable de biodiversidad:** fichas de fauna, flora y ecosistemas con nombre científico, estado de conservación, hábitat y rol ecológico.
-- **Pilares y compromiso ciudadano interactivo:** checklist en tiempo real que calcula el porcentaje de compromiso sostenible del visitante.
-- **Visor integrado de documentación del proyecto:** pestañas para consultar Tema, Línea de investigación, Problema, Justificación, Antecedentes, Wireframe, Prototipo y Prompt directamente dentro de la web.
+- **Hero enfocado en cuencas, riberas y suelos:** vista panorámica fluvial e indicadores de fragilidad del suelo, fajas ribereñas y biodiversidad hídrica.
+- **Banda interactiva Suelo → Cuenca:** curiosidades sobre riberas filtradoras, impacto de la quema en la capa fértil y arrastre de cenizas por lluvias.
+- **Módulo de contaminación en ríos, suelos y ciclo de CO₂:** pestañas interactivas que detallan fuentes de contaminación hídrica (cenizas, plásticos, mercurio), degradación del suelo (quema, vertederos, agroquímicos) y el rol de cuencas y riberas en la captura y emisión de CO₂.
+- **Soluciones sostenibles:** restauración de bosques ribereños, agricultura sin quema y gestión limpia en comunidades ribereñas.
+- **Catálogo filtrable de biodiversidad con modal:** fichas con imagen y consejos prácticos de conservación.
+- **Pilares y compromiso ciudadano interactivo:** checklist en tiempo real con insignia dinámica de nivel ambiental.
+- **Visor integrado de documentación del proyecto:** pestañas para consultar Tema, Línea de investigación, Problema, Justificación, Antecedentes, Wireframe, Prototipo y Prompt.
 
 ## 8. Prompt
 Prompt base utilizado para estructurar el proyecto:
 
 ```text
-Actúa como desarrollador frontend especializado en React y diseño UI sostenible. Crea una aplicación web informativa llamada "EcoAmazónico" enfocada en la sostenibilidad y el medio ambiente amazónico, utilizando React + Vite con arquitectura modular en src/components/ y src/data/.
+Actúa como desarrollador frontend especializado en React y diseño UI ambiental. Crea la aplicación web "EcoAmazónico" centrada en la sostenibilidad y el medio ambiente amazónico, con foco específico en la preservación de cuencas y riberas del río Amazonas, la contaminación en ríos y suelos, y el rol del CO₂.
 
 Requisitos:
-1. Mostrar indicadores clave del bioma amazónico en el Hero.
-2. Incluir una sección de desafíos ambientales (deforestación, agua, energía) con soluciones sostenibles.
-3. Implementar un catálogo filtrable de biodiversidad (Fauna, Flora, Ecosistema) con estado de conservación, hábitat y rol ecológico.
-4. Añadir pilares de acción y un checklist interactivo que calcule el porcentaje de compromiso sostenible del usuario.
-5. Incorporar la ficha documental completa del proyecto: Tema, Línea de investigación, Descripción del problema, Justificación, Antecedentes, Wireframe, Prototipo y Prompt.
-6. Usar diseño limpio en español, paleta ecológica accesible y compatibilidad con ESLint.
+1. Utilizar React + Vite con estructura modular en src/components/ y src/data/.
+2. Presentar indicadores clave sobre cuencas, fajas ribereñas, fragilidad del suelo ante la quema y biodiversidad dependiente del agua.
+3. Incluir una sección interactiva de curiosidades (suelo → río) y un módulo con pestañas sobre contaminación en ríos, contaminación del suelo y regulación de CO₂ en el río Amazonas.
+4. Añadir sección de soluciones sostenibles (restauración de riberas, agricultura sin quema y gestión limpia en comunidades), catálogo filtrable de biodiversidad con modal interactivo, pilares de acción y checklist de compromiso ciudadano.
+5. Incluir la ficha documental completa: Tema, Línea de investigación, Descripción del problema, Justificación, Antecedentes, Wireframe, Prototipo y Prompt.
+6. Incorporar imágenes temáticas, ilustraciones amazónicas decorativas y compatibilidad total con ESLint.
 ```
 
 ---
@@ -82,13 +88,18 @@ Requisitos:
 ecoamazonico/
 ├── public/
 ├── src/
+│   ├── assets/
 │   ├── components/
 │   │   ├── BiodiversitySection.jsx
+│   │   ├── CornerDecor.jsx
+│   │   ├── CuriositiesSection.jsx
 │   │   ├── Footer.jsx
 │   │   ├── Hero.jsx
 │   │   ├── Navbar.jsx
 │   │   ├── PillarsSection.jsx
+│   │   ├── PollutionAndCo2Section.jsx
 │   │   ├── ProjectDocsSection.jsx
+│   │   ├── SectionDivider.jsx
 │   │   └── SustainabilitySection.jsx
 │   ├── data/
 │   │   ├── amazonData.js

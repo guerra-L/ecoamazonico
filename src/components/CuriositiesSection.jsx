@@ -13,11 +13,11 @@ function CuriositiesSection() {
     <section className="section curiosities-band" aria-label="Curiosidades del bioma amazónico">
       <div className="container curiosities-grid">
         <div className="curiosities-intro">
-          <span className="eyebrow">¿Sabías que…? · Pulmón Vivo</span>
-          <h2>Secretos sorprendentes de la Amazonía</h2>
+          <span className="eyebrow">¿Sabías que…? · Suelo y Cuenca</span>
+          <h2>Cómo la quema y la contaminación afectan a los ríos</h2>
           <p>
-            Explora datos fascinantes que explican por qué la selva amazónica es clave
-            para el clima, el agua y la vida en toda Sudamérica.
+            Descubre por qué la salud del suelo amazónico y de las riberas arboladas
+            determina la limpieza del agua en quebradas, cochas y ríos.
           </p>
           <div className="curiosity-nav">
             {AMAZON_CURIOSITIES.map((item, index) => (

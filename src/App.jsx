@@ -4,6 +4,7 @@ import Navbar from './components/Navbar'
 import Hero from './components/Hero'
 import SectionDivider from './components/SectionDivider'
 import CuriositiesSection from './components/CuriositiesSection'
+import PollutionAndCo2Section from './components/PollutionAndCo2Section'
 import SustainabilitySection from './components/SustainabilitySection'
 import BiodiversitySection from './components/BiodiversitySection'
 import PillarsSection from './components/PillarsSection'
@@ -21,6 +22,8 @@ function App() {
         <CuriositiesSection />
         <SectionDivider tone="bg" />
         <SustainabilitySection />
+        <SectionDivider tone="alt" />
+        <PollutionAndCo2Section />
         <BiodiversitySection />
         <SectionDivider tone="alt" />
         <PillarsSection />

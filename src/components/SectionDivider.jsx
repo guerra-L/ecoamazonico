@@ -16,3 +16,4 @@ function SectionDivider({ flip = false, tone = 'light' }) {
 }
 
 export default SectionDivider
+

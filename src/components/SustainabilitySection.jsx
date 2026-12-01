@@ -6,12 +6,13 @@ function SustainabilitySection() {
       <div className="container">
         <div className="section-heading">
           <div>
-            <span className="section-kicker">Medio ambiente amazónico</span>
-            <h2>Desafíos ambientales y soluciones sostenibles</h2>
+            <span className="section-kicker">Cuencas, riberas y suelos</span>
+            <h2>Contaminación, quema de suelos y soluciones sostenibles</h2>
           </div>
           <p className="section-subtitle">
-            La sostenibilidad en la Amazonía conecta la protección de los ecosistemas con
-            alternativas productivas, hídricas y energéticas viables para la región.
+            Proteger las riberas de los ríos amazónicos y eliminar la quema del suelo es
+            fundamental para evitar el arrastre de cenizas, sedimentos y residuos hacia las
+            cuencas.
           </p>
         </div>
 

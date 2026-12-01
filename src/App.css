@@ -461,6 +461,54 @@
   color: var(--text-muted);
 }
 
+.pollution-banner {
+  display: grid;
+  grid-template-columns: 1.35fr 0.85fr;
+  gap: 1.25rem;
+  align-items: center;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 5px solid var(--primary);
+  border-radius: 16px;
+  padding: 1.35rem 1.5rem;
+  margin-bottom: 1.5rem;
+  box-shadow: var(--shadow);
+}
+
+.pollution-banner h3 {
+  margin: 0.25rem 0 0.45rem;
+  font-size: 1.22rem;
+}
+
+.pollution-banner p {
+  color: var(--text-muted);
+  font-size: 0.94rem;
+}
+
+.co2-cycle-pill {
+  background: var(--primary-soft);
+  border: 1px solid color-mix(in srgb, var(--primary) 35%, transparent);
+  border-radius: 14px;
+  padding: 1rem 1.1rem;
+  display: grid;
+  gap: 0.35rem;
+}
+
+.co2-cycle-pill strong {
+  color: var(--primary);
+  font-size: 0.92rem;
+}
+
+.co2-cycle-pill span {
+  font-size: 0.86rem;
+  color: var(--text-strong);
+  line-height: 1.45;
+}
+
+.pollution-card {
+  border-top: 3px solid color-mix(in srgb, var(--primary) 65%, transparent);
+}
+
 /* Filters & Biodiversity */
 .filter-bar {
   display: flex;
@@ -1139,6 +1187,7 @@
 
   .hero-grid,
   .curiosities-grid,
+  .pollution-banner,
   .pledge-box {
     grid-template-columns: 1fr;
   }

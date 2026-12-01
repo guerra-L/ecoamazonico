@@ -10,28 +10,28 @@ import victoriaAmazonicaImg from '../assets/victoria-amazonica.svg'
 
 export const BIOME_METRICS = [
   {
-    id: 'area',
-    value: '5.5 M km²',
-    label: 'Bosque tropical continuo',
-    detail: 'Mayor selva tropical del planeta, compartida por 8 países y 1 territorio.',
+    id: 'water',
+    value: '20 %',
+    label: 'Agua dulce fluvial del mundo',
+    detail: 'Las cuencas y riberas amazónicas sostienen la mayor red hídrica del planeta.',
+  },
+  {
+    id: 'riparian',
+    value: 'Franja viva',
+    label: 'Bosques de ribera y cochas',
+    detail: 'La vegetación ribereña filtra sedimentos y frena el arrastre de contaminantes al río.',
+  },
+  {
+    id: 'soil',
+    value: 'Suelo frágil',
+    label: 'Capa orgánica superficial',
+    detail: 'La quema destruye microorganismos y deja cenizas que las lluvias arrastran a las quebradas.',
   },
   {
     id: 'biodiversity',
     value: '10 %',
-    label: 'Biodiversidad mundial conocida',
-    detail: 'Alberga más de 40 000 especies de plantas y 1 300 especies de aves.',
-  },
-  {
-    id: 'water',
-    value: '20 %',
-    label: 'Agua dulce fluvial del mundo',
-    detail: 'La cuenca amazónica regula ciclos hídricos y lluvias a escala continental.',
-  },
-  {
-    id: 'communities',
-    value: '+400',
-    label: 'Pueblos indígenas',
-    detail: 'Guardianes ancestrales de los ecosistemas y del conocimiento botánico.',
+    label: 'Biodiversidad dependiente del agua',
+    detail: 'Miles de especies acuáticas, anfibias y ribereñas requieren cuencas y suelos sanos.',
   },
 ]
 
@@ -133,146 +133,251 @@ export const BIODIVERSITY_ITEMS = [
 export const ACTION_PILLARS = [
   {
     id: 'conservacion',
-    tag: '01 · Conservación',
-    title: 'Protección y restauración de bosques',
+    tag: '01 · Cuencas y Riberas',
+    title: 'Protección de fajas ribereñas y cochas',
     description:
-      'Impulso a corredores biológicos, monitoreo comunitario frente a la deforestación y recuperación de áreas degradadas con especies nativas.',
+      'Restauración de bosques en márgenes de ríos y quebradas para estabilizar orillas, reducir la erosión y filtrar escorrentías contaminadas.',
     highlights: [
-      'Reforestación con árboles nativos de alto valor ecológico',
-      'Vigilancia territorial apoyada por comunidades locales',
+      'Reforestación con especies nativas protectoras de orillas',
+      'Conservación de cochas y humedales que depuran el agua',
     ],
   },
   {
     id: 'bioeconomia',
-    tag: '02 · Bioeconomía',
-    title: 'Aprovechamiento sostenible del bosque en pie',
+    tag: '02 · Suelos sin Quema',
+    title: 'Manejo agrícola regenerativo y cero fuego',
     description:
-      'Fortalecimiento de cadenas productivas como cacao nativo, castaña, aguaje y camu camu bajo manejo responsable y comercio justo.',
+      'Sustitución de la roza y quema por compostaje, cobertura vegetal y sistemas agroforestales que recuperan la fertilidad sin contaminar el suelo.',
     highlights: [
-      'Valor agregado en origen sin talar el bosque primario',
-      'Ingresos dignos para familias productoras amazónicas',
+      'Conservación de materia orgánica y microorganismos del suelo',
+      'Eliminación de humo, cenizas y arrastre de sedimentos a los ríos',
     ],
   },
   {
     id: 'ecoturismo',
-    tag: '03 · Ecoturismo',
-    title: 'Turismo regenerativo y de naturaleza',
+    tag: '03 · Control de Contaminación',
+    title: 'Gestión limpia en comunidades ribereñas',
     description:
-      'Experiencias guiadas de bajo impacto en reservas comunales que financian la conservación y revalorizan la cultura local.',
+      'Reducción de quema de basura, separación de residuos en puertos y riberas, y uso de energías limpias para evitar vertimientos tóxicos.',
     highlights: [
-      'Grupos reducidos y mínima huella ambiental',
-      'Guías locales especializados en fauna y flora',
+      'Puntos de acopio y compostaje comunitario fuera de las orillas',
+      'Menor uso de combustibles contaminantes en zonas fluviales',
     ],
   },
   {
     id: 'educacion',
-    tag: '04 · Educación',
-    title: 'Ciencia abierta y conciencia ambiental',
+    tag: '04 · Vigilancia Ambiental',
+    title: 'Monitoreo ciudadano de suelos y agua',
     description:
-      'Divulgación de datos ecológicos, guías de campo y formación juvenil para tomar decisiones informadas sobre el territorio amazónico.',
+      'Educación ambiental enfocada en medir el impacto de la quema y la contaminación en cuencas amazónicas para actuar de forma temprana.',
     highlights: [
-      'Recursos educativos accesibles sobre biodiversidad',
-      'Participación ciudadana en campañas de cuidado hídrico',
+      'Guías prácticas de prevención de incendios y cuidado ribereño',
+      'Participación juvenil y comunitaria en defensa de las cuencas',
     ],
   },
 ]
 
 export const SUSTAINABLE_ACTIONS = [
   {
-    id: 'productos-bosque',
-    label: 'Elegir productos de bioeconomía amazónica certificada (castaña, cacao nativo, aguaje)',
+    id: 'cero-quema',
+    label: 'Rechazar la quema de suelos, rastrojos y residuos sólidos cerca de riberas y bosques',
     impactPoints: 25,
   },
   {
-    id: 'turismo-responsable',
-    label: 'Priorizar operadores turísticos comunitarios y respetar la fauna silvestre sin alimentarla',
+    id: 'proteger-riberas',
+    label: 'Respetar las fajas marginales de ríos y quebradas sin arrojar plásticos, aceites ni desechos',
     impactPoints: 25,
   },
   {
-    id: 'consumo-madera',
-    label: 'Evitar madera sin certificación de origen legal y apoyar la trazabilidad forestal',
+    id: 'suelo-organico',
+    label: 'Promover el compostaje y la agroforestería sin fuego para proteger la fertilidad del suelo',
     impactPoints: 25,
   },
   {
-    id: 'difusion-ambiental',
-    label: 'Compartir información verificada y apoyar proyectos de monitoreo hídrico y reforestación',
+    id: 'monitoreo-cuenca',
+    label: 'Participar en campañas de limpieza de riberas, reforestación y monitoreo de cuencas',
     impactPoints: 25,
   },
 ]
 
 export const ENVIRONMENTAL_SOLUTIONS = [
   {
-    id: 'agroforesteria',
-    area: 'Suelo y bosques',
-    challenge: 'Deforestación por expansión agrícola extensiva',
-    solution: 'Sistemas agroforestales amazónicos',
-    image: agroforesteriaImg,
-    imageAlt: 'Cultivo sostenible de cacao bajo sombra de árboles nativos amazónicos',
+    id: 'cuencas',
+    area: 'Cuencas y riberas',
+    challenge: 'Erosión de orillas y arrastre de contaminantes hacia ríos y quebradas',
+    solution: 'Restauración de bosques ribereños y fajas protectoras',
+    image: cuencasAguaImg,
+    imageAlt: 'Río amazónico y ribera cubierta de vegetación protectora',
     description:
-      'Combinan cultivos como cacao, café o frutales con árboles maderables y nativos para regenerar el suelo sin talar bosque primario.',
-    benefit: 'Conserva la cobertura arbórea y diversifica el ingreso rural.',
+      'La cobertura vegetal en las riberas actúa como filtro natural que retiene sedimentos, cenizas y residuos antes de que contaminen la cuenca amazónica.',
+    benefit: 'Mantiene orillas estables, protege el agua dulce y resguarda la fauna fluvial.',
   },
   {
-    id: 'cuencas',
-    area: 'Recursos hídricos',
-    challenge: 'Alteración y contaminación de ríos y cochas',
-    solution: 'Monitoreo comunitario y manejo de cuencas',
-    image: cuencasAguaImg,
-    imageAlt: 'Río amazónico y humedal saludable rodeado de vegetación tropical',
+    id: 'agroforesteria',
+    area: 'Quema y suelo',
+    challenge: 'Pérdida de nutrientes, incendios y contaminación del suelo por roza y quema',
+    solution: 'Agricultura amazónica sin quema y abono orgánico',
+    image: agroforesteriaImg,
+    imageAlt: 'Sistema agroforestal amazónico sin quema con cobertura vegetal saludable',
     description:
-      'Seguimiento participativo de la calidad del agua, protección de bosques ribereños y reducción de plásticos en comunidades fluviales.',
-    benefit: 'Protege el agua dulce y la fauna acuática amazónica.',
+      'Reemplaza la quema de vegetación por manejo de rastrojos, compostaje y árboles de sombra que devuelven nutrientes al suelo amazónico sin emitir humo ni tóxicos.',
+    benefit: 'Evita la degradación del suelo y corta la contaminación atmosférica e hídrica.',
   },
   {
     id: 'energia-limpia',
-    area: 'Transición energética',
-    challenge: 'Uso intensivo de combustibles fósiles en zonas aisladas',
-    solution: 'Energía solar para comunidades y reservas',
+    area: 'Residuos y contaminación',
+    challenge: 'Quema de desechos, derrames de combustibles y carga contaminante en riberas',
+    solution: 'Gestión limpia y energía solar en comunidades ribereñas',
     image: energiaSolarImg,
-    imageAlt: 'Ilustración de albergue comunitario amazónico con paneles solares',
+    imageAlt: 'Comunidad ribereña amazónica con energía solar limpia y entorno libre de quema',
     description:
-      'Implementación de microrredes solares para conservación de alimentos, educación y turismo sostenible de bajo impacto.',
-    benefit: 'Disminuye emisiones locales y fortalece la autonomía energética.',
+      'Integra microrredes solares y manejo ordenado de residuos sólidos para eliminar la quema a cielo abierto y reducir derrames de combustible en puertos fluviales.',
+    benefit: 'Disminuye contaminantes en suelo y agua, fortaleciendo la salud ribereña.',
   },
 ]
 
 export const AMAZON_CURIOSITIES = [
   {
-    id: 'rios-voladores',
-    badge: 'Clima y Agua',
-    stat: '20 mil millones t/día',
-    title: 'Los "ríos voladores" nacen en los árboles amazónicos',
+    id: 'filtro-riberas',
+    badge: 'Riberas Vivas',
+    stat: 'Escudo natural',
+    title: 'Las riberas arboladas filtran la contaminación antes de llegar al río',
     detail:
-      'Cada árbol gigante libera cientos de litros de vapor de agua al día hacia la atmósfera, formando corrientes aéreas de humedad que alimentan lluvias en gran parte de Sudamérica.',
-    takeaway: 'Conservar el bosque en pie protege el suministro de agua dulce incluso fuera de la selva.',
+      'Cuando las márgenes de ríos y quebradas conservan raíces y vegetación densa, atrapan sedimentos, cenizas y residuos arrastrados por las lluvias intensas.',
+    takeaway: 'Deforestar las riberas acelera la turbidez y contaminación de toda la cuenca.',
   },
   {
-    id: 'aguajales-carbono',
-    badge: 'Sumidero Natural',
-    stat: 'Hasta 5x carbono',
-    title: 'Las turberas y aguajales guardan carbono milenario',
+    id: 'quema-suelo',
+    badge: 'Suelo Amazónico',
+    stat: 'Capa de pocos cm',
+    title: 'La quema destruye la delgada capa fértil del suelo amazónico',
     detail:
-      'Los suelos inundados de los aguajales ralentizan la descomposición orgánica, reteniendo enormes reservas de carbono bajo tierra durante miles de años.',
-    takeaway: 'Cosechar aguaje sin talar la palmera protege uno de los ecosistemas más valiosos del planeta.',
+      'A diferencia de otros suelos, la fertilidad amazónica reside en los primeros centímetros orgánicos. El fuego elimina microorganismos esenciales y vuelve al suelo árido e impermeable.',
+    takeaway: 'Cambiar la quema por cobertura orgánica y agroforestería mantiene el suelo vivo.',
   },
   {
-    id: 'dosel-vivo',
-    badge: 'Biodiversidad',
-    stat: '+50 % de especies',
-    title: 'La mayor parte de la vida habita en las copas de los árboles',
+    id: 'lluvias-cenizas',
+    badge: 'Suelo → Cuenca',
+    stat: 'Conexión directa',
+    title: 'Lo que contamina el suelo termina en las cuencas de los ríos',
     detail:
-      'El dosel amazónico, a más de 30 metros del suelo, funciona como un universo propio donde conviven aves, orquídeas, ranas arborícolas e insectos polinizadores.',
-    takeaway: 'Cada árbol centenario perdido equivale a destruir un edificio entero de hábitats naturales.',
+      'Tras la quema o el mal manejo de residuos, las lluvias tropicales lavan cenizas, plásticos y químicos desde las chacras y orillas directamente hacia cochas y ríos.',
+    takeaway: 'Cuidar el suelo amazónico es la primera línea de defensa para tener agua limpia.',
   },
   {
-    id: 'bioeconomia-viva',
-    badge: 'Sostenibilidad',
-    stat: 'Bosque en pie',
-    title: 'El bosque vivo genera valor continuo sin deforestación',
+    id: 'aguajales-purificadores',
+    badge: 'Cuencas Sanas',
+    stat: 'Biofiltro hídrico',
+    title: 'Los humedales de aguajal purifican el agua y regulan crecientes',
     detail:
-      'Cadenas sostenibles como la castaña, el cacao nativo y los aceites amazónicos permiten ingresos estables a las familias locales mientras mantienen intacta la cobertura forestal.',
-    takeaway: 'Consumir productos amazónicos certificados impulsa directamente la conservación.',
+      'Las turberas inundadas retienen contaminantes, amortiguan inundaciones en época de creciente y liberan agua más limpia hacia los afluentes del Amazonas.',
+    takeaway: 'Proteger los humedales ribereños resguarda tanto la calidad del agua como el clima.',
   },
 ]
+
+export const POLLUTION_AND_CO2_TABS = [
+  { id: 'rios', label: 'Contaminación en Ríos' },
+  { id: 'suelo', label: 'Contaminación del Suelo' },
+  { id: 'co2', label: 'Cuencas y CO₂ en el Amazonas' },
+]
+
+export const POLLUTION_AND_CO2_DATA = {
+  rios: {
+    kicker: 'Impacto en el río Amazonas y sus afluentes',
+    title: 'Principales fuentes de contaminación en ríos y riberas',
+    summary:
+      'Las cuencas amazónicas reciben cargas contaminantes provenientes tanto de las orillas urbanas como de actividades productivas y quemas en tierra firme.',
+    cards: [
+      {
+        id: 'sedimentos-cenizas',
+        tag: 'Escorrentía y Quema',
+        title: 'Arrastre de cenizas, sedimentos y agroquímicos',
+        detail:
+          'Al quemar o deforestar riberas, las lluvias tropicales arrastran cenizas alcalinas, tierra suelta y restos de fertilizantes o plaguicidas hacia quebradas y cochas.',
+        effect: 'Aumenta la turbidez, reduce el oxígeno disuelto y altera el hábitat de peces y delfines rosados.',
+      },
+      {
+        id: 'residuos-aguas',
+        tag: 'Presión Urbana Ribereña',
+        title: 'Residuos sólidos, plásticos y aguas residuales',
+        detail:
+          'El vertimiento directo de aguas servidas y la acumulación de plásticos en puertos y márgenes fluviales degradan las franjas ribereñas.',
+        effect: 'Genera microplásticos, proliferación de patógenos y deterioro de la calidad del agua para las comunidades.',
+      },
+      {
+        id: 'mercurio-hidrocarburos',
+        tag: 'Contaminantes Tóxicos',
+        title: 'Mercurio y derrames de hidrocarburos',
+        detail:
+          'La minería aurífera aluvial y fugas de combustibles de embarcaciones incorporan sustancias persistentes en los sedimentos del lecho fluvial.',
+        effect: 'Se bioacumulan en peces y afectan la salud de la fauna y de las poblaciones ribereñas.',
+      },
+    ],
+  },
+  suelo: {
+    kicker: 'Degradación de la capa orgánica amazónica',
+    title: 'Cómo se contamina y empobrece el suelo amazónico',
+    summary:
+      'El suelo amazónico depende de una delgada capa viva de humus y raíces; alterarla con fuego, químicos o basura rompe su ciclo de regeneración.',
+    cards: [
+      {
+        id: 'roza-quema',
+        tag: 'Impacto Térmico',
+        title: 'Quema agrícola y pérdida de fertilidad biológica',
+        detail:
+          'El fuego destruye hongos micorrícicos, bacterias benéficas y nutrientes esenciales concentrados en los primeros centímetros del suelo.',
+        effect: 'Compacta el terreno, reduce la infiltración de agua y acelera la erosión hacia las cuencas.',
+      },
+      {
+        id: 'basura-quema',
+        tag: 'Toxicidad en Orillas',
+        title: 'Vertederos abiertos y quema de plásticos',
+        detail:
+          'Incinerar o enterrar plásticos, pilas y envases en suelos cercanos a riberas libera compuestos tóxicos y lixiviados contaminantes.',
+        effect: 'Contamina napas freáticas superficiales y suelos agrícolas por años.',
+      },
+      {
+        id: 'agroquimicos-suelo',
+        tag: 'Alteración Química',
+        title: 'Uso intensivo de pesticidas y pérdida de cobertura',
+        detail:
+          'Sin árboles de sombra ni abono orgánico, la radiación solar y las lluvias intensas lavan los minerales y dejan residuos químicos en el terreno.',
+        effect: 'Reduce la productividad a mediano plazo y obliga a abrir nuevas áreas de bosque.',
+      },
+    ],
+  },
+  co2: {
+    kicker: 'Equilibrio de carbono en la cuenca del río Amazonas',
+    title: 'Cuencas, riberas y regulación de CO₂ en la preservación ambiental',
+    summary:
+      'Preservar las cuencas y riberas del río Amazonas no solo protege el agua: también es decisivo para retener dióxido de carbono (CO₂) y evitar emisiones por quema.',
+    cards: [
+      {
+        id: 'emision-quema',
+        tag: 'Fuente de CO₂',
+        title: 'La quema libera carbono almacenado durante décadas',
+        detail:
+          'Cuando se queman bosques ribereños, pastizales o materia orgánica del suelo, el carbono retenido en troncos y raíces pasa rápidamente a la atmósfera como CO₂.',
+        effect: 'Agrava el calentamiento regional, prolonga sequías y eleva el riesgo de nuevos incendios.',
+      },
+      {
+        id: 'bosques-inundables',
+        tag: 'Sumidero Fluvial',
+        title: 'Riberas, várzeas y aguajales capturan CO₂ de forma continua',
+        detail:
+          'La vegetación de las márgenes del río Amazonas y sus humedales inundables absorbe CO₂ mediante fotosíntesis y lo inmoviliza en suelos saturados de agua.',
+        effect: 'Funciona como amortiguador climático mientras estabiliza las orillas de la cuenca.',
+      },
+      {
+        id: 'preservacion-doble',
+        tag: 'Preservación Integral',
+        title: 'Cuidar el río Amazonas protege agua, suelo y balance de CO₂',
+        detail:
+          'Reemplazar la quema por agroforestería, restaurar fajas ribereñas y controlar vertimientos reduce simultáneamente la contaminación fluvial y las emisiones de carbono.',
+        effect: 'Sostiene la biodiversidad del río Amazonas y fortalece la resiliencia climática local.',
+      },
+    ],
+  },
+}
 
 

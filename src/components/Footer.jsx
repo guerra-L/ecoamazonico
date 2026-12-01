@@ -5,13 +5,14 @@ function Footer() {
         <div>
           <strong>EcoAmazónico</strong>
           <p>
-            Iniciativa digital de divulgación sobre biodiversidad, conservación y
-            desarrollo sostenible en la Amazonía.
+            Iniciativa digital enfocada en la sostenibilidad, el cuidado de cuencas y
+            riberas amazónicas y la prevención de la quema y contaminación del suelo.
           </p>
         </div>
         <div className="footer-links">
           <a href="#inicio">Inicio</a>
           <a href="#sostenibilidad">Sostenibilidad</a>
+          <a href="#contaminacion">Ríos, Suelo y CO₂</a>
           <a href="#biodiversidad">Biodiversidad</a>
           <a href="#pilares">Pilares</a>
           <a href="#compromiso">Acción</a>

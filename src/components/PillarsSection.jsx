@@ -40,11 +40,11 @@ function PillarsSection() {
           <div className="section-heading">
             <div>
               <span className="section-kicker">Estrategia territorial</span>
-              <h2>Pilares de EcoAmazónico</h2>
+              <h2>Pilares para cuencas y suelos sanos</h2>
             </div>
             <p className="section-subtitle">
-              Cuatro líneas de trabajo orientadas a mantener el bosque en pie, impulsar el
-              desarrollo local y difundir conocimiento ambiental confiable.
+              Cuatro líneas de acción orientadas a proteger fajas ribereñas, erradicar la
+              quema del suelo y reducir la contaminación en comunidades amazónicas.
             </p>
           </div>
 
@@ -74,11 +74,10 @@ function PillarsSection() {
         <div className="container pledge-box">
           <div className="pledge-info">
             <span className="section-kicker">Participación ciudadana</span>
-            <h2>Tu compromiso con la Amazonía</h2>
+            <h2>Tu compromiso por riberas y suelos limpios</h2>
             <p>
-              Las decisiones cotidianas de consumo e información influyen directamente en la
-              presión sobre los bosques tropicales. Selecciona las acciones que aplicas o
-              deseas adoptar:
+              Evitar la quema, proteger las orillas y manejar bien los residuos reduce de
+              forma directa la contaminación que llega a los ríos amazónicos:
             </p>
 
             <div className="progress-card" aria-live="polite">
