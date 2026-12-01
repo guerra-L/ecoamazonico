@@ -1,6 +1,13 @@
 import { useState } from 'react'
 import { ACTION_PILLARS, SUSTAINABLE_ACTIONS } from '../data/amazonData'
 
+const PILLAR_ICONS = {
+  conservacion: '🌱',
+  bioeconomia: '🌰',
+  ecoturismo: '🛶',
+  educacion: '🔬',
+}
+
 function PillarsSection() {
   const [selectedIds, setSelectedIds] = useState(['productos-bosque'])
 
@@ -44,7 +51,12 @@ function PillarsSection() {
           <div className="pillars-grid">
             {ACTION_PILLARS.map((pillar) => (
               <article key={pillar.id} className="pillar-card">
-                <span className="pillar-tag">{pillar.tag}</span>
+                <div className="pillar-header-row">
+                  <span className="pillar-tag">{pillar.tag}</span>
+                  <span className="pillar-icon" aria-hidden="true">
+                    {PILLAR_ICONS[pillar.id]}
+                  </span>
+                </div>
                 <h3>{pillar.title}</h3>
                 <p>{pillar.description}</p>
                 <ul>
