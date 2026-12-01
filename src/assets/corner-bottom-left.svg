@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 280" fill="none" aria-hidden="true">
+  <defs>
+    <linearGradient id="blWater" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0f5c58"/>
+      <stop offset="100%" stop-color="#33b89f"/>
+    </linearGradient>
+    <linearGradient id="blLeaf" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#145c3c"/>
+      <stop offset="100%" stop-color="#45c484"/>
+    </linearGradient>
+  </defs>
+  <!-- Ondas fluviales -->
+  <path d="M0 170 C75 170 135 205 185 280 L0 280 Z" fill="url(#blWater)" opacity="0.22"/>
+  <path d="M0 205 C65 205 110 232 145 280 L0 280 Z" fill="url(#blWater)" opacity="0.32"/>
+  <!-- Helechos y hojas inferiores -->
+  <path d="M0 280 C18 180 65 112 135 65 C128 128 106 180 72 220 C128 192 185 188 242 204 C178 252 96 276 0 280 Z" fill="url(#blLeaf)" opacity="0.9"/>
+  <path d="M22 280 C48 210 92 162 158 135 C140 185 108 220 68 246 C122 232 174 238 222 260 C162 278 92 280 22 280 Z" fill="#5ad695" opacity="0.72"/>
+  <!-- Flor acuatica rosada (Victoria amazonica) -->
+  <g transform="translate(148 214)">
+    <ellipse cx="0" cy="14" rx="34" ry="12" fill="#2b8a57"/>
+    <path d="M0 10 C-18 -2 -22 -22 -8 -30 C-2 -14 0 0 0 10 Z" fill="#ff8fab"/>
+    <path d="M0 10 C18 -2 22 -22 8 -30 C2 -14 0 0 0 10 Z" fill="#ff8fab"/>
+    <path d="M0 10 C-8 -12 -8 -32 0 -38 C8 -32 8 -12 0 10 Z" fill="#ffe5ec"/>
+    <circle cx="0" cy="-6" r="4" fill="#ffd166"/>
+  </g>
+</svg>

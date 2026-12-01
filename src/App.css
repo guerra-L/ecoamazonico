@@ -2,6 +2,8 @@
   min-height: 100svh;
   display: flex;
   flex-direction: column;
+  position: relative;
+  overflow-x: clip;
 }
 
 .app-shell main {
@@ -11,13 +13,67 @@
 .container {
   width: min(1140px, 100% - 2rem);
   margin: 0 auto;
+  position: relative;
+  z-index: 20;
+}
+
+/* Decorative Amazonian corners */
+.corner-decor-layer {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 10;
+  overflow: hidden;
+}
+
+.corner-img {
+  position: absolute;
+  width: clamp(120px, 14vw, 225px);
+  height: auto;
+  opacity: 0.92;
+  filter: drop-shadow(0 8px 18px rgba(10, 42, 28, 0.16));
+  transition: transform 0.35s ease, opacity 0.3s ease;
+}
+
+.corner-tl {
+  top: 68px;
+  left: 0;
+}
+
+.corner-tr {
+  top: 68px;
+  right: 0;
+}
+
+.corner-bl {
+  bottom: 0;
+  left: 0;
+}
+
+.corner-br {
+  bottom: 0;
+  right: 0;
+}
+
+@media (max-width: 1280px) {
+  .corner-img {
+    width: clamp(90px, 11vw, 145px);
+    opacity: 0.45;
+  }
+}
+
+@media (max-width: 768px) {
+  .corner-img {
+    width: 78px;
+    opacity: 0.28;
+  }
 }
 
 /* Navbar */
 .navbar {
   position: sticky;
   top: 0;
-  z-index: 20;
+  z-index: 30;
   background: color-mix(in srgb, var(--bg) 88%, transparent);
   backdrop-filter: blur(10px);
   border-bottom: 1px solid var(--border);

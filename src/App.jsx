@@ -1,4 +1,5 @@
 import './App.css'
+import CornerDecor from './components/CornerDecor'
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
 import SustainabilitySection from './components/SustainabilitySection'
@@ -10,6 +11,7 @@ import Footer from './components/Footer'
 function App() {
   return (
     <div className="app-shell">
+      <CornerDecor />
       <Navbar />
       <main>
         <Hero />

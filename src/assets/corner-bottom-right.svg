@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 280" fill="none" aria-hidden="true">
+  <defs>
+    <linearGradient id="brLeaf1" x1="1" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#0f5337"/>
+      <stop offset="100%" stop-color="#34bd78"/>
+    </linearGradient>
+    <linearGradient id="brLeaf2" x1="1" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#1b7d52"/>
+      <stop offset="100%" stop-color="#76e3a5"/>
+    </linearGradient>
+  </defs>
+  <!-- Hojas tropicales esquina inferior derecha -->
+  <path d="M280 280 C262 175 215 108 140 62 C148 128 172 182 208 220 C150 192 92 188 35 206 C100 254 185 276 280 280 Z" fill="url(#brLeaf1)" opacity="0.9"/>
+  <path d="M256 280 C228 208 182 160 116 136 C135 186 168 222 210 248 C154 234 102 240 56 262 C116 278 186 280 256 280 Z" fill="url(#brLeaf2)" opacity="0.78"/>
+  <!-- Orquidea amazonica -->
+  <g transform="translate(134 176) rotate(-14)">
+    <ellipse cx="0" cy="-16" rx="10" ry="16" fill="#c77dff"/>
+    <ellipse cx="-16" cy="2" rx="15" ry="10" fill="#e0aaff"/>
+    <ellipse cx="16" cy="2" rx="15" ry="10" fill="#e0aaff"/>
+    <ellipse cx="0" cy="14" rx="11" ry="14" fill="#9d4edd"/>
+    <circle cx="0" cy="2" r="6" fill="#ffd166"/>
+  </g>
+  <circle cx="205" cy="96" r="5" fill="#d8f3dc" opacity="0.8"/>
+  <circle cx="88" cy="222" r="4" fill="#ffe599" opacity="0.8"/>
+</svg>
