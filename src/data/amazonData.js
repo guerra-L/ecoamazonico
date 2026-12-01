@@ -51,6 +51,7 @@ export const BIODIVERSITY_ITEMS = [
     summary:
       'Especie indicadora de la salud fluvial amazónica. Su presencia refleja ecosistemas acuáticos con buena disponibilidad de peces y baja contaminación.',
     ecologicalRole: 'Regula poblaciones de peces y mantiene el equilibrio de los canales fluviales.',
+    howToHelp: 'Apoya el monitoreo fluvial comunitario y evita el consumo de productos vinculados a pesca no regulada.',
   },
   {
     id: 'jaguar',
@@ -65,6 +66,7 @@ export const BIODIVERSITY_ITEMS = [
     summary:
       'El mayor felino de América necesita corredores biológicos amplios y sin fragmentación para desplazarse y conservar su diversidad genética.',
     ecologicalRole: 'Depredador tope que equilibra poblaciones de herbívoros y protege la regeneración vegetal.',
+    howToHelp: 'Respalda iniciativas de corredores biológicos y turismo de observación responsable.',
   },
   {
     id: 'guacamayo',
@@ -79,6 +81,7 @@ export const BIODIVERSITY_ITEMS = [
     summary:
       'Ave emblemática amenazada localmente por la captura ilegal y la pérdida de árboles maduros donde anida.',
     ecologicalRole: 'Dispersor de semillas de frutos grandes a lo largo de extensas áreas de bosque.',
+    howToHelp: 'Rechaza por completo el comercio de fauna silvestre y protege árboles antiguos.',
   },
   {
     id: 'shihuahuaco',
@@ -93,6 +96,7 @@ export const BIODIVERSITY_ITEMS = [
     summary:
       'Árbol gigante de crecimiento muy lento que supera los 40 metros de altura y almacena grandes reservas de carbono durante siglos.',
     ecologicalRole: 'Sirve de refugio y sitio de anidación para águilas harpías y guacamayos.',
+    howToHelp: 'Exige trazabilidad y certificación forestal antes de adquirir productos de madera.',
   },
   {
     id: 'victoria-amazonica',
@@ -107,6 +111,7 @@ export const BIODIVERSITY_ITEMS = [
     summary:
       'Nenúfar gigante cuyas hojas flotantes superan 1.5 metros de diámetro y cambian de color durante su floración nocturna.',
     ecologicalRole: 'Brinda sombra, refugio a alevines y microhábitats para insectos polinizadores.',
+    howToHelp: 'Promueve la conservación de lagunas amazónicas libres de residuos y contaminación.',
   },
   {
     id: 'aguajal',
@@ -121,6 +126,7 @@ export const BIODIVERSITY_ITEMS = [
     summary:
       'Ecosistemas dominados por palmeras de aguaje que actúan como inmensos sumideros de carbono y reguladores del agua.',
     ecologicalRole: 'Almacenan carbono subterráneo y proveen frutos clave para fauna y economía local.',
+    howToHelp: 'Elige frutos de aguaje cosechados mediante escalamiento sostenible sin talar la palmera.',
   },
 ]
 
@@ -229,4 +235,44 @@ export const ENVIRONMENTAL_SOLUTIONS = [
     benefit: 'Disminuye emisiones locales y fortalece la autonomía energética.',
   },
 ]
+
+export const AMAZON_CURIOSITIES = [
+  {
+    id: 'rios-voladores',
+    badge: 'Clima y Agua',
+    stat: '20 mil millones t/día',
+    title: 'Los "ríos voladores" nacen en los árboles amazónicos',
+    detail:
+      'Cada árbol gigante libera cientos de litros de vapor de agua al día hacia la atmósfera, formando corrientes aéreas de humedad que alimentan lluvias en gran parte de Sudamérica.',
+    takeaway: 'Conservar el bosque en pie protege el suministro de agua dulce incluso fuera de la selva.',
+  },
+  {
+    id: 'aguajales-carbono',
+    badge: 'Sumidero Natural',
+    stat: 'Hasta 5x carbono',
+    title: 'Las turberas y aguajales guardan carbono milenario',
+    detail:
+      'Los suelos inundados de los aguajales ralentizan la descomposición orgánica, reteniendo enormes reservas de carbono bajo tierra durante miles de años.',
+    takeaway: 'Cosechar aguaje sin talar la palmera protege uno de los ecosistemas más valiosos del planeta.',
+  },
+  {
+    id: 'dosel-vivo',
+    badge: 'Biodiversidad',
+    stat: '+50 % de especies',
+    title: 'La mayor parte de la vida habita en las copas de los árboles',
+    detail:
+      'El dosel amazónico, a más de 30 metros del suelo, funciona como un universo propio donde conviven aves, orquídeas, ranas arborícolas e insectos polinizadores.',
+    takeaway: 'Cada árbol centenario perdido equivale a destruir un edificio entero de hábitats naturales.',
+  },
+  {
+    id: 'bioeconomia-viva',
+    badge: 'Sostenibilidad',
+    stat: 'Bosque en pie',
+    title: 'El bosque vivo genera valor continuo sin deforestación',
+    detail:
+      'Cadenas sostenibles como la castaña, el cacao nativo y los aceites amazónicos permiten ingresos estables a las familias locales mientras mantienen intacta la cobertura forestal.',
+    takeaway: 'Consumir productos amazónicos certificados impulsa directamente la conservación.',
+  },
+]
+
 

@@ -7,12 +7,20 @@ function Hero() {
       <div className="container hero-grid">
         <div className="hero-copy">
           <span className="eyebrow">Conservación · Bioeconomía · Ciencia Abierta</span>
-          <h1>Proteger la Amazonía es cuidar el equilibrio climático del planeta</h1>
+          <h1>
+            Proteger la Amazonía es cuidar el{' '}
+            <span className="hero-highlight">equilibrio climático</span> del planeta
+          </h1>
           <p className="hero-lead">
             <strong>EcoAmazónico</strong> reúne información clave sobre la biodiversidad del
             bioma amazónico, el rol estratégico de sus ecosistemas y las iniciativas
             sostenibles que fortalecen el bosque en pie junto a las comunidades locales.
           </p>
+          <div className="hero-badges" aria-label="Ejes temáticos">
+            <span>🌿 Biodiversidad viva</span>
+            <span>💧 Cuencas saludables</span>
+            <span>☀️ Energía limpia</span>
+          </div>
           <div className="hero-actions">
             <a className="btn btn-primary" href="#biodiversidad">
               Explorar biodiversidad
@@ -51,4 +59,3 @@ function Hero() {
 }
 
 export default Hero
-

@@ -2,6 +2,7 @@ import './App.css'
 import CornerDecor from './components/CornerDecor'
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
+import CuriositiesSection from './components/CuriositiesSection'
 import SustainabilitySection from './components/SustainabilitySection'
 import BiodiversitySection from './components/BiodiversitySection'
 import PillarsSection from './components/PillarsSection'
@@ -15,6 +16,7 @@ function App() {
       <Navbar />
       <main>
         <Hero />
+        <CuriositiesSection />
         <SustainabilitySection />
         <BiodiversitySection />
         <PillarsSection />

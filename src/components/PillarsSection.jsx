@@ -15,6 +15,17 @@ function PillarsSection() {
     0,
   )
 
+  const guardianLevel =
+    totalScore === 100
+      ? 'Embajador Amazónico'
+      : totalScore >= 75
+        ? 'Guardián del Bosque'
+        : totalScore >= 50
+          ? 'Protector Verde'
+          : totalScore >= 25
+            ? 'Aliado Sostenible'
+            : 'Explorador Inicial'
+
   return (
     <>
       <section id="pilares" className="section section-alt">
@@ -66,10 +77,12 @@ function PillarsSection() {
               <div className="progress-track">
                 <div className="progress-fill" style={{ width: `${totalScore}%` }} />
               </div>
-              <p className="progress-caption">
-                {selectedIds.length} de {SUSTAINABLE_ACTIONS.length} prácticas sostenibles
-                seleccionadas.
-              </p>
+              <div className="guardian-row">
+                <span className="guardian-badge">{guardianLevel}</span>
+                <p className="progress-caption">
+                  {selectedIds.length} de {SUSTAINABLE_ACTIONS.length} prácticas sostenibles
+                </p>
+              </div>
             </div>
           </div>
 
