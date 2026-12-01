@@ -12,26 +12,26 @@ export const BIOME_METRICS = [
   {
     id: 'water',
     value: '20 %',
-    label: 'Agua dulce fluvial del mundo',
-    detail: 'Las cuencas y riberas amazónicas sostienen la mayor red hídrica del planeta.',
+    label: 'Agua dulce en el río Amazonas',
+    detail: 'Sus cuencas y riberas alimentan el mayor sistema fluvial del planeta.',
+  },
+  {
+    id: 'co2',
+    value: 'Sumidero CO₂',
+    label: 'Captura en riberas y várzeas',
+    detail: 'Bosques ribereños y humedales retienen CO₂ en vegetación y sedimentos.',
   },
   {
     id: 'riparian',
     value: 'Franja viva',
-    label: 'Bosques de ribera y cochas',
-    detail: 'La vegetación ribereña filtra sedimentos y frena el arrastre de contaminantes al río.',
+    label: 'Escudo frente a contaminación',
+    detail: 'Las riberas sanas filtran cenizas, plásticos y escorrentía antes del río.',
   },
   {
     id: 'soil',
-    value: 'Suelo frágil',
-    label: 'Capa orgánica superficial',
-    detail: 'La quema destruye microorganismos y deja cenizas que las lluvias arrastran a las quebradas.',
-  },
-  {
-    id: 'biodiversity',
-    value: '10 %',
-    label: 'Biodiversidad dependiente del agua',
-    detail: 'Miles de especies acuáticas, anfibias y ribereñas requieren cuencas y suelos sanos.',
+    value: 'Cero quema',
+    label: 'Preservación de suelo y aire',
+    detail: 'Evitar la quema frena emisiones de CO₂ y protege la capa fértil del suelo.',
   },
 ]
 
@@ -238,47 +238,71 @@ export const ENVIRONMENTAL_SOLUTIONS = [
 
 export const AMAZON_CURIOSITIES = [
   {
-    id: 'filtro-riberas',
-    badge: 'Riberas Vivas',
-    stat: 'Escudo natural',
-    title: 'Las riberas arboladas filtran la contaminación antes de llegar al río',
+    id: 'riberas-co2',
+    badge: 'Riberas y CO₂',
+    stat: 'Doble función',
+    title: 'Las riberas del río Amazonas capturan CO₂ y filtran el agua',
     detail:
-      'Cuando las márgenes de ríos y quebradas conservan raíces y vegetación densa, atrapan sedimentos, cenizas y residuos arrastrados por las lluvias intensas.',
-    takeaway: 'Deforestar las riberas acelera la turbidez y contaminación de toda la cuenca.',
+      'Los bosques ribereños e inundables absorben dióxido de carbono (CO₂) durante todo el año y, al mismo tiempo, actúan como barrera natural contra sedimentos y contaminantes.',
+    takeaway: 'Preservar las riberas del Amazonas estabiliza el clima y protege la calidad fluvial.',
   },
   {
-    id: 'quema-suelo',
-    badge: 'Suelo Amazónico',
-    stat: 'Capa de pocos cm',
-    title: 'La quema destruye la delgada capa fértil del suelo amazónico',
+    id: 'quema-co2-suelo',
+    badge: 'Quema y CO₂',
+    stat: 'Emisión directa',
+    title: 'Quemar el suelo amazónico libera CO₂ y contamina la cuenca',
     detail:
-      'A diferencia de otros suelos, la fertilidad amazónica reside en los primeros centímetros orgánicos. El fuego elimina microorganismos esenciales y vuelve al suelo árido e impermeable.',
-    takeaway: 'Cambiar la quema por cobertura orgánica y agroforestería mantiene el suelo vivo.',
+      'La roza y quema destruye la capa orgánica superficial, libera CO₂ almacenado en vegetación y humus, y deja cenizas que las lluvias arrastran hacia quebradas y ríos.',
+    takeaway: 'Eliminar el fuego agrícola reduce emisiones de CO₂ y evita la turbidez en el río.',
   },
   {
     id: 'lluvias-cenizas',
-    badge: 'Suelo → Cuenca',
-    stat: 'Conexión directa',
-    title: 'Lo que contamina el suelo termina en las cuencas de los ríos',
+    badge: 'Suelo → Río',
+    stat: 'Arrastre pluvial',
+    title: 'La contaminación del suelo termina en el cauce del Amazonas',
     detail:
-      'Tras la quema o el mal manejo de residuos, las lluvias tropicales lavan cenizas, plásticos y químicos desde las chacras y orillas directamente hacia cochas y ríos.',
-    takeaway: 'Cuidar el suelo amazónico es la primera línea de defensa para tener agua limpia.',
+      'Residuos plásticos, agroquímicos y cenizas vertidos en suelos cercanos a las orillas son lavados por las lluvias tropicales directamente hacia cochas y afluentes.',
+    takeaway: 'Cuidar el suelo de la cuenca es esencial para preservar la vida del río Amazonas.',
   },
   {
     id: 'aguajales-purificadores',
-    badge: 'Cuencas Sanas',
-    stat: 'Biofiltro hídrico',
-    title: 'Los humedales de aguajal purifican el agua y regulan crecientes',
+    badge: 'Várzeas y Agua',
+    stat: 'Carbono milenario',
+    title: 'Los humedales ribereños guardan CO₂ y depuran el agua',
     detail:
-      'Las turberas inundadas retienen contaminantes, amortiguan inundaciones en época de creciente y liberan agua más limpia hacia los afluentes del Amazonas.',
-    takeaway: 'Proteger los humedales ribereños resguarda tanto la calidad del agua como el clima.',
+      'Las turberas y aguajales ligados a la cuenca amazónica retienen grandes volúmenes de carbono bajo el agua y amortiguan contaminantes en época de creciente.',
+    takeaway: 'Conservar humedales y cochas garantiza agua más limpia y menor CO₂ atmosférico.',
   },
 ]
 
 export const POLLUTION_AND_CO2_TABS = [
-  { id: 'rios', label: 'Contaminación en Ríos' },
-  { id: 'suelo', label: 'Contaminación del Suelo' },
-  { id: 'co2', label: 'Cuencas y CO₂ en el Amazonas' },
+  { id: 'co2', label: 'Cuencas, Riberas y CO₂' },
+  { id: 'rios', label: 'Contaminación en el Río Amazonas' },
+  { id: 'suelo', label: 'Quema y Contaminación del Suelo' },
+]
+
+export const CO2_PRESERVATION_LEVERS = [
+  {
+    id: 'fajas-riberenas',
+    label: 'Proteger y reforestar fajas ribereñas del río Amazonas',
+    detail: 'Retiene sedimentos en la orilla y captura CO₂ en árboles nativos ribereños.',
+    co2Impact: 35,
+    waterImpact: 35,
+  },
+  {
+    id: 'suelo-sin-quema',
+    label: 'Eliminar la quema de suelos y rastrojos en la cuenca',
+    detail: 'Evita liberar CO₂ a la atmósfera y previene el arrastre de cenizas al río.',
+    co2Impact: 35,
+    waterImpact: 30,
+  },
+  {
+    id: 'humedales-limpios',
+    label: 'Conservar humedales (aguajales/várzeas) y controlar vertimientos',
+    detail: 'Mantiene intactos los sumideros milenarios de carbono y reduce plásticos/tóxicos.',
+    co2Impact: 30,
+    waterImpact: 35,
+  },
 ]
 
 export const POLLUTION_AND_CO2_DATA = {

@@ -13,11 +13,11 @@ function CuriositiesSection() {
     <section className="section curiosities-band" aria-label="Curiosidades del bioma amazónico">
       <div className="container curiosities-grid">
         <div className="curiosities-intro">
-          <span className="eyebrow">¿Sabías que…? · Suelo y Cuenca</span>
-          <h2>Cómo la quema y la contaminación afectan a los ríos</h2>
+          <span className="eyebrow">¿Sabías que…? · Río Amazonas y CO₂</span>
+          <h2>Cuencas, riberas y CO₂ en el equilibrio del Amazonas</h2>
           <p>
-            Descubre por qué la salud del suelo amazónico y de las riberas arboladas
-            determina la limpieza del agua en quebradas, cochas y ríos.
+            Descubre cómo las riberas arboladas, el suelo libre de quema y los humedales
+            regulan el dióxido de carbono (CO₂) y protegen el agua del río Amazonas.
           </p>
           <div className="curiosity-nav">
             {AMAZON_CURIOSITIES.map((item, index) => (

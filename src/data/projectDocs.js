@@ -1,11 +1,11 @@
 export const PROJECT_METADATA = {
-  tema: 'Sostenibilidad y Medio Ambiente Amazónico: preservación de cuencas y riberas del río Amazonas frente a la contaminación de aguas y suelos, y regulación del CO₂ (EcoAmazónico).',
+  tema: 'Cuencas, riberas y regulación del CO₂ en la preservación del medio ambiente del río Amazonas frente a la contaminación de ríos y suelos (EcoAmazónico).',
   lineaInvestigacion:
-    'Tecnologías de la Información y Comunicación (TIC) aplicadas a la sostenibilidad ambiental, conservación de cuencas hidrográficas, control de contaminación en ríos y suelos, y mitigación de emisiones de CO₂.',
+    'Tecnologías de la Información y Comunicación (TIC) aplicadas a la preservación del medio ambiente amazónico, gestión de cuencas y riberas, control de contaminación hídrica/edáfica y balance de CO₂.',
   problema:
-    'Las cuencas y riberas del río Amazonas enfrentan un deterioro creciente por la contaminación de aguas y suelos: arrastre de cenizas, sedimentos y agroquímicos tras la quema de vegetación; vertimiento de residuos sólidos y aguas residuales; presencia de mercurio e hidrocarburos; y pérdida de fajas ribereñas. Además, la quema de suelos y bosques libera grandes cantidades de CO₂ a la atmósfera y debilita los sumideros naturales de carbono de la cuenca.',
+    'La preservación ambiental del río Amazonas se ve amenazada por la degradación de sus cuencas y riberas, la quema de suelos, el vertimiento de residuos y contaminantes hacia el cauce fluvial, y la liberación masiva de CO₂. Al perder vegetación ribereña y quemar materia orgánica del suelo, se destruyen sumideros clave de carbono y aumenta el arrastre de cenizas, sedimentos y tóxicos hacia el río Amazonas.',
   justificacion:
-    'EcoAmazónico se justifica en la necesidad de explicar de forma clara e interactiva cómo la contaminación del suelo y de las riberas afecta directamente al río Amazonas y al balance de CO₂. Permite comprender los focos contaminantes y promover soluciones viables como la restauración de fajas ribereñas, la agricultura sin quema, el manejo limpio de residuos y la preservación de humedales captadores de carbono, utilizando una arquitectura web modular en React y Vite.',
+    'EcoAmazónico se justifica en la necesidad de mostrar con claridad el papel estratégico de las cuencas, riberas y captura de CO₂ en la preservación del río Amazonas. A través de simuladores, pestañas interactivas y fichas técnicas, conecta la problemática de contaminación en ríos y suelos con soluciones concretas (fajas ribereñas vivas, cero quema y protección de humedales), sobre una arquitectura web modular en React y Vite.',
   antecedentes: [
     {
       title: 'RAISG y monitoreo de cuencas amazónicas',
