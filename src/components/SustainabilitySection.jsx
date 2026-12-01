@@ -1,0 +1,43 @@
+import { ENVIRONMENTAL_SOLUTIONS } from '../data/amazonData'
+
+function SustainabilitySection() {
+  return (
+    <section id="sostenibilidad" className="section">
+      <div className="container">
+        <div className="section-heading">
+          <div>
+            <span className="section-kicker">Medio ambiente amazónico</span>
+            <h2>Desafíos ambientales y soluciones sostenibles</h2>
+          </div>
+          <p className="section-subtitle">
+            La sostenibilidad en la Amazonía conecta la protección de los ecosistemas con
+            alternativas productivas, hídricas y energéticas viables para la región.
+          </p>
+        </div>
+
+        <div className="cards-grid">
+          {ENVIRONMENTAL_SOLUTIONS.map((item) => (
+            <article key={item.id} className="bio-card">
+              <div className="bio-card-top">
+                <span className="category-badge">{item.area}</span>
+                <span className="status-badge tone-stable">Solución sostenible</span>
+              </div>
+              <h3>{item.solution}</h3>
+              <p className="scientific-name">Reto: {item.challenge}</p>
+              <p className="bio-summary">{item.description}</p>
+              <dl className="bio-meta">
+                <div>
+                  <dt>Impacto ambiental</dt>
+                  <dd>{item.benefit}</dd>
+                </div>
+              </dl>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+  )
+}
+
+export default SustainabilitySection
+

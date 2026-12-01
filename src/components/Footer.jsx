@@ -11,9 +11,11 @@ function Footer() {
         </div>
         <div className="footer-links">
           <a href="#inicio">Inicio</a>
+          <a href="#sostenibilidad">Sostenibilidad</a>
           <a href="#biodiversidad">Biodiversidad</a>
           <a href="#pilares">Pilares</a>
           <a href="#compromiso">Acción</a>
+          <a href="#proyecto">Proyecto</a>
         </div>
       </div>
     </footer>

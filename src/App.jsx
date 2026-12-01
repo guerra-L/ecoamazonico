@@ -1,8 +1,10 @@
 import './App.css'
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
+import SustainabilitySection from './components/SustainabilitySection'
 import BiodiversitySection from './components/BiodiversitySection'
 import PillarsSection from './components/PillarsSection'
+import ProjectDocsSection from './components/ProjectDocsSection'
 import Footer from './components/Footer'
 
 function App() {
@@ -11,8 +13,10 @@ function App() {
       <Navbar />
       <main>
         <Hero />
+        <SustainabilitySection />
         <BiodiversitySection />
         <PillarsSection />
+        <ProjectDocsSection />
       </main>
       <Footer />
     </div>

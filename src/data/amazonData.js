@@ -171,3 +171,34 @@ export const SUSTAINABLE_ACTIONS = [
     impactPoints: 25,
   },
 ]
+
+export const ENVIRONMENTAL_SOLUTIONS = [
+  {
+    id: 'agroforesteria',
+    area: 'Suelo y bosques',
+    challenge: 'Deforestación por expansión agrícola extensiva',
+    solution: 'Sistemas agroforestales amazónicos',
+    description:
+      'Combinan cultivos como cacao, café o frutales con árboles maderables y nativos para regenerar el suelo sin talar bosque primario.',
+    benefit: 'Conserva la cobertura arbórea y diversifica el ingreso rural.',
+  },
+  {
+    id: 'cuencas',
+    area: 'Recursos hídricos',
+    challenge: 'Alteración y contaminación de ríos y cochas',
+    solution: 'Monitoreo comunitario y manejo de cuencas',
+    description:
+      'Seguimiento participativo de la calidad del agua, protección de bosques ribereños y reducción de plásticos en comunidades fluviales.',
+    benefit: 'Protege el agua dulce y la fauna acuática amazónica.',
+  },
+  {
+    id: 'energia-limpia',
+    area: 'Transición energética',
+    challenge: 'Uso intensivo de combustibles fósiles en zonas aisladas',
+    solution: 'Energía solar para comunidades y reservas',
+    description:
+      'Implementación de microrredes solares para conservación de alimentos, educación y turismo sostenible de bajo impacto.',
+    benefit: 'Disminuye emisiones locales y fortalece la autonomía energética.',
+  },
+]
+
