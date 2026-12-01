@@ -1,3 +1,13 @@
+import agroforesteriaImg from '../assets/agroforesteria.jpg'
+import aguajalImg from '../assets/aguajal.svg'
+import cuencasAguaImg from '../assets/cuencas-agua.jpg'
+import delfinRosadoImg from '../assets/delfin-rosado.jpg'
+import energiaSolarImg from '../assets/energia-solar.svg'
+import guacamayoImg from '../assets/guacamayo-escarlata.jpg'
+import jaguarImg from '../assets/jaguar-amazonico.jpg'
+import shihuahuacoImg from '../assets/shihuahuaco.svg'
+import victoriaAmazonicaImg from '../assets/victoria-amazonica.svg'
+
 export const BIOME_METRICS = [
   {
     id: 'area',
@@ -35,6 +45,8 @@ export const BIODIVERSITY_ITEMS = [
     scientificName: 'Inia geoffrensis',
     status: 'En peligro',
     statusTone: 'danger',
+    image: delfinRosadoImg,
+    imageAlt: 'Delfín rosado emergiendo en aguas tranquilas de un río amazónico',
     habitat: 'Ríos de aguas negras, blancas y lagunas inundables',
     summary:
       'Especie indicadora de la salud fluvial amazónica. Su presencia refleja ecosistemas acuáticos con buena disponibilidad de peces y baja contaminación.',
@@ -47,6 +59,8 @@ export const BIODIVERSITY_ITEMS = [
     scientificName: 'Panthera onca',
     status: 'Casi amenazado',
     statusTone: 'warning',
+    image: jaguarImg,
+    imageAlt: 'Jaguar amazónico caminando junto a un arroyo en la selva tropical',
     habitat: 'Bosques densos de tierra firme y riberas húmedas',
     summary:
       'El mayor felino de América necesita corredores biológicos amplios y sin fragmentación para desplazarse y conservar su diversidad genética.',
@@ -59,6 +73,8 @@ export const BIODIVERSITY_ITEMS = [
     scientificName: 'Ara macao',
     status: 'Preocupación menor',
     statusTone: 'stable',
+    image: guacamayoImg,
+    imageAlt: 'Dos guacamayos escarlata posados en una rama del dosel amazónico',
     habitat: 'Dosel de bosques tropicales y colpas de arcilla ribereñas',
     summary:
       'Ave emblemática amenazada localmente por la captura ilegal y la pérdida de árboles maduros donde anida.',
@@ -71,6 +87,8 @@ export const BIODIVERSITY_ITEMS = [
     scientificName: 'Dipteryx micrantha',
     status: 'Vulnerable',
     statusTone: 'warning',
+    image: shihuahuacoImg,
+    imageAlt: 'Ilustración de un árbol gigante shihuahuaco con raíces tablares en la selva',
     habitat: 'Bosques primarios de llanura amazónica',
     summary:
       'Árbol gigante de crecimiento muy lento que supera los 40 metros de altura y almacena grandes reservas de carbono durante siglos.',
@@ -83,6 +101,8 @@ export const BIODIVERSITY_ITEMS = [
     scientificName: 'Victoria amazonica',
     status: 'Preocupación menor',
     statusTone: 'stable',
+    image: victoriaAmazonicaImg,
+    imageAlt: 'Ilustración de hojas flotantes y flor de victoria amazónica en una cocha',
     habitat: 'Cocha y lagunas tranquilas de agua dulce',
     summary:
       'Nenúfar gigante cuyas hojas flotantes superan 1.5 metros de diámetro y cambian de color durante su floración nocturna.',
@@ -95,6 +115,8 @@ export const BIODIVERSITY_ITEMS = [
     scientificName: 'Mauritia flexuosa',
     status: 'Prioritario',
     statusTone: 'info',
+    image: aguajalImg,
+    imageAlt: 'Ilustración de palmeras de aguaje sobre humedal amazónico',
     habitat: 'Turberas y suelos permanentemente inundados',
     summary:
       'Ecosistemas dominados por palmeras de aguaje que actúan como inmensos sumideros de carbono y reguladores del agua.',
@@ -178,6 +200,8 @@ export const ENVIRONMENTAL_SOLUTIONS = [
     area: 'Suelo y bosques',
     challenge: 'Deforestación por expansión agrícola extensiva',
     solution: 'Sistemas agroforestales amazónicos',
+    image: agroforesteriaImg,
+    imageAlt: 'Cultivo sostenible de cacao bajo sombra de árboles nativos amazónicos',
     description:
       'Combinan cultivos como cacao, café o frutales con árboles maderables y nativos para regenerar el suelo sin talar bosque primario.',
     benefit: 'Conserva la cobertura arbórea y diversifica el ingreso rural.',
@@ -187,6 +211,8 @@ export const ENVIRONMENTAL_SOLUTIONS = [
     area: 'Recursos hídricos',
     challenge: 'Alteración y contaminación de ríos y cochas',
     solution: 'Monitoreo comunitario y manejo de cuencas',
+    image: cuencasAguaImg,
+    imageAlt: 'Río amazónico y humedal saludable rodeado de vegetación tropical',
     description:
       'Seguimiento participativo de la calidad del agua, protección de bosques ribereños y reducción de plásticos en comunidades fluviales.',
     benefit: 'Protege el agua dulce y la fauna acuática amazónica.',
@@ -196,6 +222,8 @@ export const ENVIRONMENTAL_SOLUTIONS = [
     area: 'Transición energética',
     challenge: 'Uso intensivo de combustibles fósiles en zonas aisladas',
     solution: 'Energía solar para comunidades y reservas',
+    image: energiaSolarImg,
+    imageAlt: 'Ilustración de albergue comunitario amazónico con paneles solares',
     description:
       'Implementación de microrredes solares para conservación de alimentos, educación y turismo sostenible de bajo impacto.',
     benefit: 'Disminuye emisiones locales y fortalece la autonomía energética.',

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Humedales de aguajal en la Amazonía">
+  <defs>
+    <linearGradient id="wetSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#bfe3cf"/>
+      <stop offset="60%" stop-color="#e5f3ea"/>
+      <stop offset="100%" stop-color="#205242"/>
+    </linearGradient>
+    <linearGradient id="peatWater" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#19473a"/>
+      <stop offset="100%" stop-color="#0b241d"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#wetSky)"/>
+  <rect y="290" width="800" height="160" fill="url(#peatWater)"/>
+  <path d="M0 290 Q200 260 420 282 T800 278 L800 310 L0 310 Z" fill="#1d5b42"/>
+  <g stroke="#5c422c" stroke-width="11" stroke-linecap="round">
+    <line x1="170" y1="305" x2="178" y2="140"/>
+    <line x1="345" y1="302" x2="338" y2="115"/>
+    <line x1="530" y1="304" x2="540" y2="132"/>
+    <line x1="670" y1="308" x2="660" y2="160"/>
+  </g>
+  <g fill="#22774c">
+    <circle cx="178" cy="135" r="46"/>
+    <circle cx="150" cy="148" r="28"/>
+    <circle cx="206" cy="148" r="28"/>
+    <circle cx="338" cy="110" r="54"/>
+    <circle cx="305" cy="126" r="32"/>
+    <circle cx="371" cy="126" r="32"/>
+    <circle cx="540" cy="128" r="48"/>
+    <circle cx="512" cy="142" r="28"/>
+    <circle cx="568" cy="142" r="28"/>
+    <circle cx="660" cy="155" r="40"/>
+  </g>
+  <g fill="#0e3026" opacity="0.45">
+    <rect x="172" y="310" width="10" height="105"/>
+    <rect x="336" y="310" width="10" height="120"/>
+    <rect x="534" y="310" width="10" height="110"/>
+    <rect x="658" y="310" width="10" height="90"/>
+  </g>
+  <path d="M120 350 Q260 342 400 352 T680 348" fill="none" stroke="#62b58b" stroke-width="2.5" opacity="0.45"/>
+  <path d="M80 390 Q240 382 440 392 T740 388" fill="none" stroke="#62b58b" stroke-width="2" opacity="0.35"/>
+</svg>

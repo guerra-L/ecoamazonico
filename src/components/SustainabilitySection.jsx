@@ -18,6 +18,9 @@ function SustainabilitySection() {
         <div className="cards-grid">
           {ENVIRONMENTAL_SOLUTIONS.map((item) => (
             <article key={item.id} className="bio-card">
+              <div className="card-media">
+                <img src={item.image} alt={item.imageAlt} loading="lazy" />
+              </div>
               <div className="bio-card-top">
                 <span className="category-badge">{item.area}</span>
                 <span className="status-badge tone-stable">Solución sostenible</span>

@@ -41,6 +41,9 @@ function BiodiversitySection() {
         <div className="cards-grid">
           {filteredItems.map((item) => (
             <article key={item.id} className="bio-card">
+              <div className="card-media">
+                <img src={item.image} alt={item.imageAlt} loading="lazy" />
+              </div>
               <div className="bio-card-top">
                 <span className="category-badge">{item.category}</span>
                 <span className={`status-badge tone-${item.statusTone}`}>{item.status}</span>

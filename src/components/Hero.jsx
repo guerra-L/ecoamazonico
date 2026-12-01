@@ -1,3 +1,4 @@
+import amazonHeroImg from '../assets/amazon-hero.jpg'
 import { BIOME_METRICS } from '../data/amazonData'
 
 function Hero() {
@@ -23,6 +24,13 @@ function Hero() {
         </div>
 
         <aside className="metrics-panel" aria-label="Indicadores clave de la Amazonía">
+          <div className="hero-media">
+            <img
+              src={amazonHeroImg}
+              alt="Vista panorámica de río amazónico y dosel de selva tropical al amanecer"
+            />
+            <span className="hero-media-caption">Cuenca Amazónica · Bosque en pie</span>
+          </div>
           <div className="metrics-header">
             <span className="status-dot" aria-hidden="true" />
             <span>Datos clave del bioma amazónico</span>
