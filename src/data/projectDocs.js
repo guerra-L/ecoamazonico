@@ -25,15 +25,14 @@ export const PROJECT_METADATA = {
   ],
   prototipo: {
     resumen:
-      'Prototipo web funcional de alta fidelidad construido con React 19 y Vite, ambientado con estética amazónica, ilustraciones botánicas en esquinas y bordes, divisores ondulados y soporte claro/oscuro.',
+      'Prototipo web funcional de alta fidelidad construido con React 19 y Vite, diseñado sobre una paleta amazónica profunda (verde esmeralda y turquesa fluvial), contornos topográficos de cuenca, tipografía moderna Outfit + Inter y fotografías detalladas.',
     modulos: [
-      'Hero con enfoque en cuencas, riberas y suelos sanos junto a 4 indicadores clave.',
-      'Banda interactiva "¿Sabías que…?" sobre riberas filtradoras, quema de suelos y escorrentía hacia ríos.',
-      'Sección interactiva especializada en contaminación de ríos, degradación del suelo y balance de CO₂ en el río Amazonas.',
-      'Sección de soluciones sostenibles frente a contaminación en cuencas, quema del suelo y manejo de residuos.',
-      'Catálogo filtrable de biodiversidad amazónica con modal interactivo de ficha ampliada y consejos de conservación.',
-      'Pilares estratégicos y calculadora en tiempo real de compromiso ciudadano cero quema y protección ribereña.',
-      'Visor integrado de documentación del proyecto (Tema, Problema, Justificación, Antecedentes, Wireframe, Prototipo y Prompt).',
+      'Hero con enfoque en cuencas, riberas y control de CO₂ junto a fotografía fluvial e indicadores clave.',
+      'Simulador interactivo de preservación (Retención de CO₂ y Preservación del río Amazonas) y pestañas de Cuencas/CO₂, Ríos y Suelo.',
+      'Sección de soluciones sostenibles frente a contaminación en cuencas, quema del suelo y manejo limpio en riberas.',
+      'Banda interactiva "¿Sabías que…?" sobre riberas filtradoras, quema de suelos, CO₂ y humedales.',
+      'Catálogo filtrable de biodiversidad amazónica con fotografía en todas las fichas y modal ampliado.',
+      'Pilares estratégicos, checklist ciudadano y visor documental completo del proyecto.',
     ],
   },
   promptBase: `Actúa como desarrollador frontend especializado en React y diseño UI ambiental. Crea la aplicación web "EcoAmazónico" centrada en la sostenibilidad y el medio ambiente amazónico, con foco específico en la preservación de cuencas y riberas del río Amazonas, la contaminación en ríos y suelos, y el rol del CO₂.
@@ -49,32 +48,32 @@ Requisitos:
 
 export const WIREFRAME_BLOCKS = [
   {
-    zone: '1. Header / Navbar + Decoración en Esquínas',
-    layout: 'Logo EcoAmazónico (izquierda) + Enlaces por sección (derecha) + marco botánico amazónico',
+    zone: '1. Header / Navbar + Fondo Topográfico de Cuenca',
+    layout: 'Logo EcoAmazónico (izquierda) + Enlaces por sección (derecha) + líneas fluviales de fondo',
     height: 'sm',
   },
   {
-    zone: '2. Hero: Cuencas, Riberas y Suelos Libres de Contaminación',
-    layout: 'Propuesta de valor y CTAs | Panel visual de río amazónico y cuadrícula 2x2 de métricas',
+    zone: '2. Hero: Cuencas, Riberas y Control de CO₂',
+    layout: 'Propuesta de valor, ejes temáticos y CTAs | Panel fluvial y cuadrícula 2x2 de métricas',
     height: 'lg',
   },
   {
-    zone: '3. Banda Interactiva: Curiosidades Suelo → Cuenca',
-    layout: 'Selector de datos (Riberas vivas, Quema del suelo, Escorrentía, Aguajales) + tarjeta destacada',
+    zone: '3. Simulador de CO₂ + Cuencas, Ríos y Suelo',
+    layout: 'Simulador interactivo con 2 barras (%) + pestañas (Cuencas y CO₂, Ríos, Suelo)',
     height: 'md',
   },
   {
-    zone: '4. Soluciones frente a Contaminación y Quema',
-    layout: '3 tarjetas con imagen (Restauración de riberas, Agricultura sin quema, Gestión limpia)',
+    zone: '4. Soluciones Ambientales y Curiosidades',
+    layout: '3 tarjetas fotográficas de soluciones + banda interactiva "¿Sabías que…?"',
     height: 'md',
   },
   {
-    zone: '5. Catálogo de Biodiversidad + Pilares y Compromiso',
-    layout: 'Filtros + modal de ficha ampliada | 4 pilares estratégicos + checklist con insignia dinámica',
+    zone: '5. Biodiversidad + Pilares y Compromiso',
+    layout: 'Filtros + 6 fichas fotográficas con modal | 4 pilares + checklist ciudadano',
     height: 'md',
   },
   {
-    zone: '6. Ficha del Proyecto + Footer',
+    zone: '6. Documentación del Proyecto + Footer',
     layout: 'Pestañas interactivas (Contexto, Antecedentes, Wireframe, Prototipo, Prompt) + pie de página',
     height: 'sm',
   },

@@ -1,12 +1,12 @@
 import agroforesteriaImg from '../assets/agroforesteria.jpg'
-import aguajalImg from '../assets/aguajal.svg'
+import aguajalImg from '../assets/aguajal.jpg'
 import cuencasAguaImg from '../assets/cuencas-agua.jpg'
 import delfinRosadoImg from '../assets/delfin-rosado.jpg'
-import energiaSolarImg from '../assets/energia-solar.svg'
+import riberaLimpiaImg from '../assets/ribera-limpia.jpg'
 import guacamayoImg from '../assets/guacamayo-escarlata.jpg'
 import jaguarImg from '../assets/jaguar-amazonico.jpg'
-import shihuahuacoImg from '../assets/shihuahuaco.svg'
-import victoriaAmazonicaImg from '../assets/victoria-amazonica.svg'
+import shihuahuacoImg from '../assets/shihuahuaco.jpg'
+import victoriaAmazonicaImg from '../assets/victoria-amazonica.jpg'
 
 export const BIOME_METRICS = [
   {
@@ -91,7 +91,7 @@ export const BIODIVERSITY_ITEMS = [
     status: 'Vulnerable',
     statusTone: 'warning',
     image: shihuahuacoImg,
-    imageAlt: 'Ilustración de un árbol gigante shihuahuaco con raíces tablares en la selva',
+    imageAlt: 'Árbol gigante shihuahuaco con raíces tablares en bosque ribereño amazónico',
     habitat: 'Bosques primarios de llanura amazónica',
     summary:
       'Árbol gigante de crecimiento muy lento que supera los 40 metros de altura y almacena grandes reservas de carbono durante siglos.',
@@ -106,7 +106,7 @@ export const BIODIVERSITY_ITEMS = [
     status: 'Preocupación menor',
     statusTone: 'stable',
     image: victoriaAmazonicaImg,
-    imageAlt: 'Ilustración de hojas flotantes y flor de victoria amazónica en una cocha',
+    imageAlt: 'Hojas flotantes y flor de victoria amazónica en una cocha de agua tranquila',
     habitat: 'Cocha y lagunas tranquilas de agua dulce',
     summary:
       'Nenúfar gigante cuyas hojas flotantes superan 1.5 metros de diámetro y cambian de color durante su floración nocturna.',
@@ -121,7 +121,7 @@ export const BIODIVERSITY_ITEMS = [
     status: 'Prioritario',
     statusTone: 'info',
     image: aguajalImg,
-    imageAlt: 'Ilustración de palmeras de aguaje sobre humedal amazónico',
+    imageAlt: 'Humedal de aguajal amazónico con palmeras reflejadas en aguas tranquilas',
     habitat: 'Turberas y suelos permanentemente inundados',
     summary:
       'Ecosistemas dominados por palmeras de aguaje que actúan como inmensos sumideros de carbono y reguladores del agua.',
@@ -228,8 +228,8 @@ export const ENVIRONMENTAL_SOLUTIONS = [
     area: 'Residuos y contaminación',
     challenge: 'Quema de desechos, derrames de combustibles y carga contaminante en riberas',
     solution: 'Gestión limpia y energía solar en comunidades ribereñas',
-    image: energiaSolarImg,
-    imageAlt: 'Comunidad ribereña amazónica con energía solar limpia y entorno libre de quema',
+    image: riberaLimpiaImg,
+    imageAlt: 'Estación comunitaria sostenible con paneles solares en ribera del río Amazonas',
     description:
       'Integra microrredes solares y manejo ordenado de residuos sólidos para eliminar la quema a cielo abierto y reducir derrames de combustible en puertos fluviales.',
     benefit: 'Disminuye contaminantes en suelo y agua, fortaleciendo la salud ribereña.',

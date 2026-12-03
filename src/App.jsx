@@ -3,9 +3,9 @@ import CornerDecor from './components/CornerDecor'
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
 import SectionDivider from './components/SectionDivider'
-import CuriositiesSection from './components/CuriositiesSection'
 import PollutionAndCo2Section from './components/PollutionAndCo2Section'
 import SustainabilitySection from './components/SustainabilitySection'
+import CuriositiesSection from './components/CuriositiesSection'
 import BiodiversitySection from './components/BiodiversitySection'
 import PillarsSection from './components/PillarsSection'
 import ProjectDocsSection from './components/ProjectDocsSection'
@@ -19,15 +19,16 @@ function App() {
       <main>
         <Hero />
         <SectionDivider tone="emerald" />
-        <CuriositiesSection />
-        <SectionDivider tone="bg" />
-        <SustainabilitySection />
-        <SectionDivider tone="alt" />
         <PollutionAndCo2Section />
+        <SectionDivider />
+        <SustainabilitySection />
+        <SectionDivider tone="emerald" />
+        <CuriositiesSection />
+        <SectionDivider />
         <BiodiversitySection />
-        <SectionDivider tone="alt" />
+        <SectionDivider />
         <PillarsSection />
-        <SectionDivider tone="alt" />
+        <SectionDivider />
         <ProjectDocsSection />
       </main>
       <Footer />

@@ -28,22 +28,19 @@ Esquema estructural de baja fidelidad que organiza la jerarquía visual de la pl
 
 ```text
 +-------------------------------------------------------------------+
-| NAVBAR: [Logo EcoAmazónico] [Inicio][Sostenibilidad][Ríos y CO2]..|
+| NAVBAR: [Logo EcoAmazónico] [Inicio][Cuencas y CO2][Soluciones]... |
 +-------------------------------------------------------------------+
-| HERO: Cuencas, Riberas y Suelos Libres de Contaminación           |
-|  [Propuesta + Badges + CTAs]   | [Foto Río + Métricas 2x2]        |
+| HERO: Cuencas, Riberas y Control de CO₂                           |
+|  [Propuesta + Ejes + CTAs]     | [Foto Río + Métricas 2x2]        |
 +-------------------------------------------------------------------+
-| BANDA INTERACTIVA: ¿Sabías que...? Suelo → Cuenca                 |
-|  [Píldoras de temas]           | [Dato destacado + Siguiente]     |
+| SIMULADOR DE CO₂ + CUENCAS, RÍOS Y SUELO (Pestañas)               |
+|  [Retención CO₂ % / Río %]     | [Cuencas y CO2][Ríos][Suelo]     |
 +-------------------------------------------------------------------+
-| CONTAMINACIÓN, QUEMA DE SUELOS Y SOLUCIONES SOSTENIBLES           |
+| SOLUCIONES AMBIENTALES + CURIOSIDADES SUELO → RÍO → CO₂           |
 |  [Restauración de riberas] [Agricultura sin quema] [Gestión limpia]|
 +-------------------------------------------------------------------+
-| RÍOS, SUELO Y CO₂ EN EL AMAZONAS (Pestañas)                       |
-|  [Contaminación en Ríos] [Contaminación del Suelo] [Cuencas y CO2]|
-+-------------------------------------------------------------------+
 | BIODIVERSIDAD AMAZÓNICA (Filtros + Modal de ficha ampliada)       |
-|  [Todas] [Fauna] [Flora] [Ecosistema] -> 6 fichas con imagen      |
+|  [Todas] [Fauna] [Flora] [Ecosistema] -> 6 fichas fotográficas    |
 +-------------------------------------------------------------------+
 | PILARES (Cuencas, Cero Quema, Control) + COMPROMISO INTERACTIVO   |
 |  [Nivel dinámico + barra %]    | [Checklist cero quema y riberas] |
@@ -56,12 +53,11 @@ Esquema estructural de baja fidelidad que organiza la jerarquía visual de la pl
 ```
 
 ## 7. Prototipo
-Prototipo web funcional de alta fidelidad implementado en **React 19 + Vite**, que incluye:
-- **Hero enfocado en cuencas, riberas y suelos:** vista panorámica fluvial e indicadores de fragilidad del suelo, fajas ribereñas y biodiversidad hídrica.
-- **Banda interactiva Suelo → Cuenca:** curiosidades sobre riberas filtradoras, impacto de la quema en la capa fértil y arrastre de cenizas por lluvias.
-- **Módulo de contaminación en ríos, suelos y ciclo de CO₂:** pestañas interactivas que detallan fuentes de contaminación hídrica (cenizas, plásticos, mercurio), degradación del suelo (quema, vertederos, agroquímicos) y el rol de cuencas y riberas en la captura y emisión de CO₂.
-- **Soluciones sostenibles:** restauración de bosques ribereños, agricultura sin quema y gestión limpia en comunidades ribereñas.
-- **Catálogo filtrable de biodiversidad con modal:** fichas con imagen y consejos prácticos de conservación.
+Prototipo web funcional de alta fidelidad implementado en **React 19 + Vite**, sobre una paleta amazónica profunda (verde esmeralda y turquesa fluvial), contornos topográficos de cuenca, tipografía moderna `Outfit` + `Inter` y fotografías detalladas:
+- **Hero enfocado en cuencas, riberas y control de CO₂:** vista panorámica fluvial e indicadores de captura de CO₂, fajas ribereñas y cero quema.
+- **Simulador interactivo y módulo de Cuencas, Ríos, Suelo y CO₂:** palancas interactivas que calculan retención de CO₂ y preservación del río Amazonas en tiempo real, más pestañas especializadas.
+- **Soluciones sostenibles y curiosidades Suelo → Río → CO₂:** restauración de bosques ribereños, agricultura sin quema, gestión limpia con energía solar y tarjetas interactivas.
+- **Catálogo filtrable de biodiversidad con modal:** 6 fichas fotográficas detalladas y consejos prácticos de conservación.
 - **Pilares y compromiso ciudadano interactivo:** checklist en tiempo real con insignia dinámica de nivel ambiental.
 - **Visor integrado de documentación del proyecto:** pestañas para consultar Tema, Línea de investigación, Problema, Justificación, Antecedentes, Wireframe, Prototipo y Prompt.
 

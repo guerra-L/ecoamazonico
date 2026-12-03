@@ -1,15 +1,58 @@
 import { useState } from 'react'
 import { ACTION_PILLARS, SUSTAINABLE_ACTIONS } from '../data/amazonData'
 
-const PILLAR_ICONS = {
-  conservacion: '🌱',
-  bioeconomia: '🌰',
-  ecoturismo: '🛶',
-  educacion: '🔬',
+function PillarIcon({ id }) {
+  if (id === 'conservacion') {
+    return (
+      <svg viewBox="0 0 24 24" fill="none">
+        <path
+          d="M3 16c3-3 6-3 9 0s6 3 9 0M6 11c0-4 3-7 6-7s6 3 6 7"
+          stroke="currentColor"
+          strokeWidth="1.8"
+          strokeLinecap="round"
+        />
+      </svg>
+    )
+  }
+  if (id === 'bioeconomia') {
+    return (
+      <svg viewBox="0 0 24 24" fill="none">
+        <path
+          d="M12 20V9M12 13c-4 0-6-2.5-6-6 4 0 6 2 6 6Zm0-2c4 0 6-2.5 6-6-4 0-6 2-6 6Z"
+          stroke="currentColor"
+          strokeWidth="1.8"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+        />
+      </svg>
+    )
+  }
+  if (id === 'ecoturismo') {
+    return (
+      <svg viewBox="0 0 24 24" fill="none">
+        <path
+          d="M12 3 4 7v5c0 4.6 3.4 8.6 8 9.6 4.6-1 8-5 8-9.6V7l-8-4Z"
+          stroke="currentColor"
+          strokeWidth="1.8"
+          strokeLinejoin="round"
+        />
+      </svg>
+    )
+  }
+  return (
+    <svg viewBox="0 0 24 24" fill="none">
+      <path
+        d="M4 18V8m5 10V5m5 13v-7m5 7V9"
+        stroke="currentColor"
+        strokeWidth="1.8"
+        strokeLinecap="round"
+      />
+    </svg>
+  )
 }
 
 function PillarsSection() {
-  const [selectedIds, setSelectedIds] = useState(['productos-bosque'])
+  const [selectedIds, setSelectedIds] = useState(['cero-quema'])
 
   const toggleAction = (id) => {
     setSelectedIds((prev) =>
@@ -54,7 +97,7 @@ function PillarsSection() {
                 <div className="pillar-header-row">
                   <span className="pillar-tag">{pillar.tag}</span>
                   <span className="pillar-icon" aria-hidden="true">
-                    {PILLAR_ICONS[pillar.id]}
+                    <PillarIcon id={pillar.id} />
                   </span>
                 </div>
                 <h3>{pillar.title}</h3>
@@ -122,4 +165,3 @@ function PillarsSection() {
 }
 
 export default PillarsSection
-

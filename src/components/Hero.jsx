@@ -17,9 +17,40 @@ function Hero() {
             y del suelo por quema, y sostienen la preservación ambiental amazónica.
           </p>
           <div className="hero-badges" aria-label="Ejes temáticos">
-            <span>🌊 Cuencas y riberas</span>
-            <span>🌿 Captura de CO₂</span>
-            <span>🔥 Cero quema en suelos</span>
+            <span>
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path
+                  d="M3 15c3-3 6-3 9 0s6 3 9 0M3 9c3-3 6-3 9 0s6 3 9 0"
+                  stroke="currentColor"
+                  strokeWidth="1.9"
+                  strokeLinecap="round"
+                />
+              </svg>
+              Cuencas y riberas
+            </span>
+            <span>
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path
+                  d="M17.5 19H7a4 4 0 0 1-.4-7.98A5.5 5.5 0 0 1 17.3 9.5a3.5 3.5 0 0 1 .2 7"
+                  stroke="currentColor"
+                  strokeWidth="1.9"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                />
+              </svg>
+              Captura de CO₂
+            </span>
+            <span>
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path
+                  d="M12 21c4.5 0 7-3.2 7-7.2 0-3.5-2.5-6.8-7-10.8-4.5 4-7 7.3-7 10.8C5 17.8 7.5 21 12 21Z"
+                  stroke="currentColor"
+                  strokeWidth="1.9"
+                  strokeLinejoin="round"
+                />
+              </svg>
+              Suelos sin quema
+            </span>
           </div>
           <div className="hero-actions">
             <a className="btn btn-primary" href="#contaminacion">

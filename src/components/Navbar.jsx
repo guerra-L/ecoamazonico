@@ -25,8 +25,8 @@ function Navbar() {
 
         <nav className="nav-links" aria-label="Navegación principal">
           <a href="#inicio">Inicio</a>
-          <a href="#sostenibilidad">Sostenibilidad</a>
-          <a href="#contaminacion">Ríos, Suelo y CO₂</a>
+          <a href="#contaminacion">Cuencas y CO₂</a>
+          <a href="#sostenibilidad">Soluciones</a>
           <a href="#biodiversidad">Biodiversidad</a>
           <a href="#pilares">Pilares</a>
           <a href="#compromiso">Acción</a>

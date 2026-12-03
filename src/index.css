@@ -1,43 +1,30 @@
 :root {
-  --bg: #f6f8f5;
-  --surface: #ffffff;
-  --surface-alt: #edf3ed;
-  --text: #35473e;
-  --text-strong: #10241a;
-  --text-muted: #5a6d62;
-  --border: #d7e2d9;
-  --primary: #176947;
-  --primary-dark: #0f4d33;
-  --primary-soft: rgba(23, 105, 71, 0.1);
-  --accent: #2f9e66;
-  --shadow: 0 14px 34px -12px rgba(16, 36, 26, 0.14);
-  --sans: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
-  --display: 'Fraunces', Georgia, serif;
+  --bg: #051612;
+  --surface: #0c261f;
+  --surface-elevated: #11332a;
+  --surface-alt: #081e18;
+  --text: #e8f5ef;
+  --text-strong: #ffffff;
+  --text-muted: #c9e3d7;
+  --border: rgba(52, 211, 153, 0.22);
+  --primary: #10b981;
+  --primary-bright: #34d399;
+  --primary-dark: #059669;
+  --primary-soft: rgba(16, 185, 129, 0.16);
+  --river: #22d3ee;
+  --accent: #34d399;
+  --shadow: 0 18px 40px -14px rgba(0, 0, 0, 0.55);
+  --sans: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --display: 'Outfit', 'Inter', system-ui, sans-serif;
 
   font-family: var(--sans);
   font-size: 16px;
-  line-height: 1.6;
+  line-height: 1.65;
   color: var(--text);
   background: var(--bg);
+  color-scheme: dark;
   scroll-behavior: smooth;
   -webkit-font-smoothing: antialiased;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #0c1712;
-    --surface: #13221b;
-    --surface-alt: #172a21;
-    --text: #c2d1c8;
-    --text-strong: #f0f6f2;
-    --text-muted: #93aa9c;
-    --border: #253d31;
-    --primary: #3ab97f;
-    --primary-dark: #2ea26d;
-    --primary-soft: rgba(58, 185, 127, 0.14);
-    --accent: #58cf97;
-    --shadow: 0 14px 32px -12px rgba(0, 0, 0, 0.45);
-  }
 }
 
 *,
@@ -48,8 +35,13 @@
 
 body {
   margin: 0;
-  background: var(--bg);
   color: var(--text);
+  background:
+    radial-gradient(circle at 12% 8%, rgba(16, 185, 129, 0.22), transparent 40%),
+    radial-gradient(circle at 88% 16%, rgba(34, 211, 238, 0.15), transparent 42%),
+    radial-gradient(circle at 50% 60%, rgba(13, 148, 136, 0.14), transparent 55%),
+    linear-gradient(180deg, #04130f 0%, #071e18 50%, #04130f 100%);
+  background-attachment: fixed;
 }
 
 h1,
@@ -57,12 +49,24 @@ h2,
 h3 {
   margin: 0;
   color: var(--text-strong);
-  line-height: 1.2;
+  line-height: 1.18;
+  opacity: 1;
 }
 
 h1,
 h2 {
   font-family: var(--display);
+  letter-spacing: -0.02em;
+}
+
+p,
+li,
+dd,
+dt,
+span,
+a,
+label {
+  opacity: 1;
 }
 
 p {
