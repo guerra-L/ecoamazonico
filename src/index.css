@@ -1,30 +1,32 @@
 :root {
   --bg: #051612;
-  --surface: #0c261f;
-  --surface-elevated: #11332a;
-  --surface-alt: #081e18;
-  --text: #e8f5ef;
+  --surface: #0d2b22;
+  --surface-elevated: #12382d;
+  --surface-alt: #08201a;
+  --text: #f3fbf7;
   --text-strong: #ffffff;
-  --text-muted: #c9e3d7;
-  --border: rgba(52, 211, 153, 0.22);
+  --text-muted: #e0f3ea;
+  --border: rgba(110, 231, 183, 0.28);
   --primary: #10b981;
-  --primary-bright: #34d399;
+  --primary-bright: #5eead4;
   --primary-dark: #059669;
-  --primary-soft: rgba(16, 185, 129, 0.16);
-  --river: #22d3ee;
+  --primary-soft: rgba(16, 185, 129, 0.2);
+  --river: #67e8f9;
   --accent: #34d399;
   --shadow: 0 18px 40px -14px rgba(0, 0, 0, 0.55);
   --sans: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
   --display: 'Outfit', 'Inter', system-ui, sans-serif;
 
   font-family: var(--sans);
-  font-size: 16px;
-  line-height: 1.65;
+  font-size: 17px;
+  font-weight: 450;
+  line-height: 1.68;
   color: var(--text);
   background: var(--bg);
   color-scheme: dark;
   scroll-behavior: smooth;
   -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
 *,
@@ -37,9 +39,9 @@ body {
   margin: 0;
   color: var(--text);
   background:
-    radial-gradient(circle at 12% 8%, rgba(16, 185, 129, 0.22), transparent 40%),
-    radial-gradient(circle at 88% 16%, rgba(34, 211, 238, 0.15), transparent 42%),
-    radial-gradient(circle at 50% 60%, rgba(13, 148, 136, 0.14), transparent 55%),
+    radial-gradient(circle at 12% 8%, rgba(16, 185, 129, 0.2), transparent 40%),
+    radial-gradient(circle at 88% 16%, rgba(34, 211, 238, 0.14), transparent 42%),
+    radial-gradient(circle at 50% 60%, rgba(13, 148, 136, 0.12), transparent 55%),
     linear-gradient(180deg, #04130f 0%, #071e18 50%, #04130f 100%);
   background-attachment: fixed;
 }
@@ -49,14 +51,14 @@ h2,
 h3 {
   margin: 0;
   color: var(--text-strong);
-  line-height: 1.18;
+  line-height: 1.24;
   opacity: 1;
 }
 
 h1,
 h2 {
   font-family: var(--display);
-  letter-spacing: -0.02em;
+  letter-spacing: -0.01em;
 }
 
 p,
@@ -65,7 +67,8 @@ dd,
 dt,
 span,
 a,
-label {
+label,
+strong {
   opacity: 1;
 }
 
