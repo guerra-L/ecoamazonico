@@ -18,17 +18,17 @@ function App() {
       <Navbar />
       <main>
         <Hero />
-        <SectionDivider tone="emerald" />
+        <SectionDivider tone="emerald" variant="co2" />
         <PollutionAndCo2Section />
-        <SectionDivider />
+        <SectionDivider variant="river" />
         <SustainabilitySection />
-        <SectionDivider tone="emerald" />
+        <SectionDivider tone="emerald" variant="leaf" />
         <CuriositiesSection />
-        <SectionDivider />
+        <SectionDivider variant="river" />
         <BiodiversitySection />
-        <SectionDivider />
+        <SectionDivider variant="leaf" />
         <PillarsSection />
-        <SectionDivider />
+        <SectionDivider variant="co2" />
         <ProjectDocsSection />
       </main>
       <Footer />

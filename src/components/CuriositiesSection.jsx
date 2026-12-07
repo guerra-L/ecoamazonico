@@ -34,6 +34,7 @@ function CuriositiesSection() {
         </div>
 
         <article className="curiosity-spotlight" aria-live="polite">
+          <div className="curiosity-halo" aria-hidden="true" />
           <div className="curiosity-top">
             <span className="curiosity-stat">{currentFact.stat}</span>
             <span className="curiosity-counter">

@@ -5,6 +5,42 @@ import {
   POLLUTION_AND_CO2_TABS,
 } from '../data/amazonData'
 
+function TopicBadgeIcon({ tab }) {
+  if (tab === 'rios') {
+    return (
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path
+          d="M12 3.5C8.5 8 6 11.2 6 14.5a6 6 0 1 0 12 0c0-3.3-2.5-6.5-6-11Z"
+          stroke="currentColor"
+          strokeWidth="1.8"
+          strokeLinejoin="round"
+        />
+      </svg>
+    )
+  }
+  if (tab === 'suelo') {
+    return (
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path
+          d="M4 17h16M6 13c2.5-3.5 5.5-5.5 10-7-1 4.5-3.2 7.5-7 8.5M12 17v-3.5"
+          stroke="currentColor"
+          strokeWidth="1.8"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+        />
+      </svg>
+    )
+  }
+  return (
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <circle cx="12" cy="12" r="3.2" stroke="currentColor" strokeWidth="1.8" />
+      <circle cx="5.5" cy="9.5" r="2.2" stroke="currentColor" strokeWidth="1.6" />
+      <circle cx="18.5" cy="9.5" r="2.2" stroke="currentColor" strokeWidth="1.6" />
+      <path d="M7.6 10.4 9 11m6 0 1.4-.6" stroke="currentColor" strokeWidth="1.6" />
+    </svg>
+  )
+}
+
 function PollutionAndCo2Section() {
   const [activeTab, setActiveTab] = useState('co2')
   const [activeLevers, setActiveLevers] = useState(['fajas-riberenas', 'suelo-sin-quema'])
@@ -52,7 +88,12 @@ function PollutionAndCo2Section() {
             <div className="co2-meters" aria-live="polite">
               <div className="co2-meter-card">
                 <div className="progress-header">
-                  <span>Retención de CO₂ en cuenca</span>
+                  <span className="co2-meter-title">
+                    <span className="mini-icon">
+                      <TopicBadgeIcon tab="co2" />
+                    </span>
+                    Retención de CO₂ en cuenca
+                  </span>
                   <strong>{co2Retention} %</strong>
                 </div>
                 <div className="progress-track">
@@ -61,7 +102,12 @@ function PollutionAndCo2Section() {
               </div>
               <div className="co2-meter-card">
                 <div className="progress-header">
-                  <span>Preservación del río Amazonas</span>
+                  <span className="co2-meter-title">
+                    <span className="mini-icon river-icon">
+                      <TopicBadgeIcon tab="rios" />
+                    </span>
+                    Preservación del río Amazonas
+                  </span>
                   <strong>{riverPreservation} %</strong>
                 </div>
                 <div className="progress-track">
@@ -123,7 +169,12 @@ function PollutionAndCo2Section() {
             <p>{activeContent.summary}</p>
           </div>
           <div className="co2-cycle-pill" aria-label="Relación cuencas, contaminación y CO2">
-            <strong>Cuencas + Riberas + CO₂</strong>
+            <div className="cycle-pill-head">
+              <span className="mini-icon river-icon">
+                <TopicBadgeIcon tab={activeTab} />
+              </span>
+              <strong>Cuencas + Riberas + CO₂</strong>
+            </div>
             <span>
               Preservar riberas y evitar la quema de suelos protege el agua del río
               Amazonas y mantiene activa la captura de CO₂.
@@ -136,6 +187,9 @@ function PollutionAndCo2Section() {
             <article key={card.id} className="bio-card pollution-card">
               <div className="bio-card-top">
                 <span className="category-badge">{card.tag}</span>
+                <span className="card-topic-icon" aria-hidden="true">
+                  <TopicBadgeIcon tab={activeTab} />
+                </span>
               </div>
               <h3>{card.title}</h3>
               <p className="bio-summary">{card.detail}</p>
