@@ -1,11 +1,16 @@
 import agroforesteriaImg from '../assets/agroforesteria.jpg'
 import aguajalImg from '../assets/aguajal.jpg'
+import contaminacionRiberaImg from '../assets/contaminacion-ribera.jpg'
 import cuencasAguaImg from '../assets/cuencas-agua.jpg'
 import delfinRosadoImg from '../assets/delfin-rosado.jpg'
-import riberaLimpiaImg from '../assets/ribera-limpia.jpg'
 import guacamayoImg from '../assets/guacamayo-escarlata.jpg'
 import jaguarImg from '../assets/jaguar-amazonico.jpg'
+import quemaCo2Img from '../assets/quema-co2.jpg'
+import riberaAmazonicaImg from '../assets/ribera-amazonica.jpg'
+import riberaLimpiaImg from '../assets/ribera-limpia.jpg'
+import rioAmazonasAereoImg from '../assets/rio-amazonas-aereo.jpg'
 import shihuahuacoImg from '../assets/shihuahuaco.jpg'
+import sueloQuemaImg from '../assets/suelo-quema.jpg'
 import victoriaAmazonicaImg from '../assets/victoria-amazonica.jpg'
 
 export const BIOME_METRICS = [
@@ -241,6 +246,8 @@ export const AMAZON_CURIOSITIES = [
     id: 'riberas-co2',
     badge: 'Riberas y CO₂',
     stat: 'Doble función',
+    image: riberaAmazonicaImg,
+    imageAlt: 'Bosque ribereño amazónico denso reflejado sobre aguas tranquilas',
     title: 'Las riberas del río Amazonas capturan CO₂ y filtran el agua',
     detail:
       'Los bosques ribereños e inundables absorben dióxido de carbono (CO₂) durante todo el año y, al mismo tiempo, actúan como barrera natural contra sedimentos y contaminantes.',
@@ -250,6 +257,8 @@ export const AMAZON_CURIOSITIES = [
     id: 'quema-co2-suelo',
     badge: 'Quema y CO₂',
     stat: 'Emisión directa',
+    image: quemaCo2Img,
+    imageAlt: 'Imagen satelital de columnas de humo por quemas sobre la cuenca amazónica',
     title: 'Quemar el suelo amazónico libera CO₂ y contamina la cuenca',
     detail:
       'La roza y quema destruye la capa orgánica superficial, libera CO₂ almacenado en vegetación y humus, y deja cenizas que las lluvias arrastran hacia quebradas y ríos.',
@@ -259,6 +268,8 @@ export const AMAZON_CURIOSITIES = [
     id: 'lluvias-cenizas',
     badge: 'Suelo → Río',
     stat: 'Arrastre pluvial',
+    image: sueloQuemaImg,
+    imageAlt: 'Terreno amazónico rozado con troncos y suelo expuesto por tala y quema',
     title: 'La contaminación del suelo termina en el cauce del Amazonas',
     detail:
       'Residuos plásticos, agroquímicos y cenizas vertidos en suelos cercanos a las orillas son lavados por las lluvias tropicales directamente hacia cochas y afluentes.',
@@ -268,6 +279,8 @@ export const AMAZON_CURIOSITIES = [
     id: 'aguajales-purificadores',
     badge: 'Várzeas y Agua',
     stat: 'Carbono milenario',
+    image: aguajalImg,
+    imageAlt: 'Humedal de aguajal amazónico rodeado de palmeras en aguas oscuras',
     title: 'Los humedales ribereños guardan CO₂ y depuran el agua',
     detail:
       'Las turberas y aguajales ligados a la cuenca amazónica retienen grandes volúmenes de carbono bajo el agua y amortiguan contaminantes en época de creciente.',
@@ -316,6 +329,8 @@ export const POLLUTION_AND_CO2_DATA = {
         id: 'sedimentos-cenizas',
         tag: 'Escorrentía y Quema',
         title: 'Arrastre de cenizas, sedimentos y agroquímicos',
+        image: sueloQuemaImg,
+        imageAlt: 'Área deforestada y quemada que expone suelo y cenizas al arrastre pluvial',
         detail:
           'Al quemar o deforestar riberas, las lluvias tropicales arrastran cenizas alcalinas, tierra suelta y restos de fertilizantes o plaguicidas hacia quebradas y cochas.',
         effect: 'Aumenta la turbidez, reduce el oxígeno disuelto y altera el hábitat de peces y delfines rosados.',
@@ -324,6 +339,8 @@ export const POLLUTION_AND_CO2_DATA = {
         id: 'residuos-aguas',
         tag: 'Presión Urbana Ribereña',
         title: 'Residuos sólidos, plásticos y aguas residuales',
+        image: contaminacionRiberaImg,
+        imageAlt: 'Acumulación de residuos plásticos y desechos sólidos en la ribera de un río',
         detail:
           'El vertimiento directo de aguas servidas y la acumulación de plásticos en puertos y márgenes fluviales degradan las franjas ribereñas.',
         effect: 'Genera microplásticos, proliferación de patógenos y deterioro de la calidad del agua para las comunidades.',
@@ -332,6 +349,8 @@ export const POLLUTION_AND_CO2_DATA = {
         id: 'mercurio-hidrocarburos',
         tag: 'Contaminantes Tóxicos',
         title: 'Mercurio y derrames de hidrocarburos',
+        image: delfinRosadoImg,
+        imageAlt: 'Delfín rosado amazónico en aguas fluviales vulnerables a contaminación tóxica',
         detail:
           'La minería aurífera aluvial y fugas de combustibles de embarcaciones incorporan sustancias persistentes en los sedimentos del lecho fluvial.',
         effect: 'Se bioacumulan en peces y afectan la salud de la fauna y de las poblaciones ribereñas.',
@@ -348,6 +367,8 @@ export const POLLUTION_AND_CO2_DATA = {
         id: 'roza-quema',
         tag: 'Impacto Térmico',
         title: 'Quema agrícola y pérdida de fertilidad biológica',
+        image: sueloQuemaImg,
+        imageAlt: 'Suelo amazónico degradado por tala y quema agrícola con restos de troncos',
         detail:
           'El fuego destruye hongos micorrícicos, bacterias benéficas y nutrientes esenciales concentrados en los primeros centímetros del suelo.',
         effect: 'Compacta el terreno, reduce la infiltración de agua y acelera la erosión hacia las cuencas.',
@@ -356,17 +377,21 @@ export const POLLUTION_AND_CO2_DATA = {
         id: 'basura-quema',
         tag: 'Toxicidad en Orillas',
         title: 'Vertederos abiertos y quema de plásticos',
+        image: contaminacionRiberaImg,
+        imageAlt: 'Desechos plásticos expuestos sobre suelo cercano a ribera fluvial',
         detail:
           'Incinerar o enterrar plásticos, pilas y envases en suelos cercanos a riberas libera compuestos tóxicos y lixiviados contaminantes.',
         effect: 'Contamina napas freáticas superficiales y suelos agrícolas por años.',
       },
       {
         id: 'agroquimicos-suelo',
-        tag: 'Alteración Química',
-        title: 'Uso intensivo de pesticidas y pérdida de cobertura',
+        tag: 'Alternativa sin Químicos',
+        title: 'Uso intensivo de pesticidas frente a cobertura agroforestal',
+        image: agroforesteriaImg,
+        imageAlt: 'Cultivo agroforestal sostenible que protege el suelo amazónico sin químicos agresivos',
         detail:
-          'Sin árboles de sombra ni abono orgánico, la radiación solar y las lluvias intensas lavan los minerales y dejan residuos químicos en el terreno.',
-        effect: 'Reduce la productividad a mediano plazo y obliga a abrir nuevas áreas de bosque.',
+          'Sin árboles de sombra ni abono orgánico, las lluvias intensas lavan los minerales y dejan residuos químicos en el terreno; la agroforestería evita ese desgaste.',
+        effect: 'Recupera la fertilidad natural y evita abrir nuevas áreas de bosque.',
       },
     ],
   },
@@ -380,6 +405,8 @@ export const POLLUTION_AND_CO2_DATA = {
         id: 'emision-quema',
         tag: 'Fuente de CO₂',
         title: 'La quema libera carbono almacenado durante décadas',
+        image: quemaCo2Img,
+        imageAlt: 'Columnas de humo sobre la Amazonía por incendios y liberación de CO2',
         detail:
           'Cuando se queman bosques ribereños, pastizales o materia orgánica del suelo, el carbono retenido en troncos y raíces pasa rápidamente a la atmósfera como CO₂.',
         effect: 'Agrava el calentamiento regional, prolonga sequías y eleva el riesgo de nuevos incendios.',
@@ -388,6 +415,8 @@ export const POLLUTION_AND_CO2_DATA = {
         id: 'bosques-inundables',
         tag: 'Sumidero Fluvial',
         title: 'Riberas, várzeas y aguajales capturan CO₂ de forma continua',
+        image: rioAmazonasAereoImg,
+        imageAlt: 'Vista aérea del río Amazonas serpenteando entre bosques densos captadores de CO2',
         detail:
           'La vegetación de las márgenes del río Amazonas y sus humedales inundables absorbe CO₂ mediante fotosíntesis y lo inmoviliza en suelos saturados de agua.',
         effect: 'Funciona como amortiguador climático mientras estabiliza las orillas de la cuenca.',
@@ -396,6 +425,8 @@ export const POLLUTION_AND_CO2_DATA = {
         id: 'preservacion-doble',
         tag: 'Preservación Integral',
         title: 'Cuidar el río Amazonas protege agua, suelo y balance de CO₂',
+        image: riberaAmazonicaImg,
+        imageAlt: 'Ribera arbolada conservada en río amazónico con cielo despejado',
         detail:
           'Reemplazar la quema por agroforestería, restaurar fajas ribereñas y controlar vertimientos reduce simultáneamente la contaminación fluvial y las emisiones de carbono.',
         effect: 'Sostiene la biodiversidad del río Amazonas y fortalece la resiliencia climática local.',

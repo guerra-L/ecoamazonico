@@ -835,6 +835,21 @@
   pointer-events: none;
 }
 
+.curiosity-media {
+  border-radius: 14px;
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  border: 1px solid rgba(52, 211, 153, 0.25);
+  background: #04130f;
+}
+
+.curiosity-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
 .curiosity-top {
   display: flex;
   justify-content: space-between;

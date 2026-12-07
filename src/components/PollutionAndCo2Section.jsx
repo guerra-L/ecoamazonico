@@ -185,6 +185,9 @@ function PollutionAndCo2Section() {
         <div className="cards-grid">
           {activeContent.cards.map((card) => (
             <article key={card.id} className="bio-card pollution-card">
+              <div className="card-media">
+                <img src={card.image} alt={card.imageAlt} loading="lazy" />
+              </div>
               <div className="bio-card-top">
                 <span className="category-badge">{card.tag}</span>
                 <span className="card-topic-icon" aria-hidden="true">
